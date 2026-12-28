@@ -1,0 +1,16 @@
+{
+  "cells": 414359,
+  "studies": 21,
+  "study_sample_labels": 103,
+  "cell_classes": 17,
+  "missing_required": {
+    "Repository.Study.ID": 0,
+    "Repository.Sample.ID": 0,
+    "cellclass": 0,
+    "model": 0,
+    "time.point": 0,
+    "time.group": 0
+  },
+  "unit_note": "Sample labels require original-study animal and pooling verification for biological inference.",
+  "input_sha256": "9d0900a60e99b10315144414c8d69aee61c7a1a397551c1e0f5f3469979a4f36"
+}
