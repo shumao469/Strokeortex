@@ -1,0 +1,200 @@
+{
+  "created_local": "2026-12-30T09:09:50.587481+08:00",
+  "stage": "frozen from public path metadata before reading expression or effects",
+  "study_role": "new cross-context exploratory development diagnostic, not the sealed external test and not original 12 x 1% gate",
+  "scope": "preinfected GL261 brain tumour cell line transplant; target-aggregated author DESeq2 files with 3 biological tumour replicates; animals not individually recoverable from each table",
+  "source_repository": "https://api.github.com/repos/GilbertLabUCSF/gbm_perturb",
+  "commit": "f831c5e7e995cc59d3710c0321a4ae8732082d80",
+  "raw_url": "https://raw.githubusercontent.com/GilbertLabUCSF/gbm_perturb/f831c5e7e995cc59d3710c0321a4ae8732082d80/",
+  "paired_target_files": {
+    "Abtb1": {
+      "RT": "shared_data/deseq_output/preinf_Abtb1_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Abtb1_noRT_non-targeting_noRT.csv"
+    },
+    "Atp5c1": {
+      "RT": "shared_data/deseq_output/preinf_Atp5c1_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Atp5c1_noRT_non-targeting_noRT.csv"
+    },
+    "Bard1": {
+      "RT": "shared_data/deseq_output/preinf_Bard1_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Bard1_noRT_non-targeting_noRT.csv"
+    },
+    "Brca2": {
+      "RT": "shared_data/deseq_output/preinf_Brca2_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Brca2_noRT_non-targeting_noRT.csv"
+    },
+    "Cdkn1a": {
+      "RT": "shared_data/deseq_output/preinf_Cdkn1a_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Cdkn1a_noRT_non-targeting_noRT.csv"
+    },
+    "Cdkn2a": {
+      "RT": "shared_data/deseq_output/preinf_Cdkn2a_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Cdkn2a_noRT_non-targeting_noRT.csv"
+    },
+    "Cenpj": {
+      "RT": "shared_data/deseq_output/preinf_Cenpj_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Cenpj_noRT_non-targeting_noRT.csv"
+    },
+    "Chek1": {
+      "RT": "shared_data/deseq_output/preinf_Chek1_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Chek1_noRT_non-targeting_noRT.csv"
+    },
+    "Cyp19a1": {
+      "RT": "shared_data/deseq_output/preinf_Cyp19a1_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Cyp19a1_noRT_non-targeting_noRT.csv"
+    },
+    "Dclre1c": {
+      "RT": "shared_data/deseq_output/preinf_Dclre1c_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Dclre1c_noRT_non-targeting_noRT.csv"
+    },
+    "Eif2s1": {
+      "RT": "shared_data/deseq_output/preinf_Eif2s1_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Eif2s1_noRT_non-targeting_noRT.csv"
+    },
+    "Ercc4": {
+      "RT": "shared_data/deseq_output/preinf_Ercc4_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Ercc4_noRT_non-targeting_noRT.csv"
+    },
+    "Fanca": {
+      "RT": "shared_data/deseq_output/preinf_Fanca_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Fanca_noRT_non-targeting_noRT.csv"
+    },
+    "Ifnar1": {
+      "RT": "shared_data/deseq_output/preinf_Ifnar1_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Ifnar1_noRT_non-targeting_noRT.csv"
+    },
+    "Lig4": {
+      "RT": "shared_data/deseq_output/preinf_Lig4_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Lig4_noRT_non-targeting_noRT.csv"
+    },
+    "Lmo7": {
+      "RT": "shared_data/deseq_output/preinf_Lmo7_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Lmo7_noRT_non-targeting_noRT.csv"
+    },
+    "Mre11a": {
+      "RT": "shared_data/deseq_output/preinf_Mre11a_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Mre11a_noRT_non-targeting_noRT.csv"
+    },
+    "Nat2": {
+      "RT": "shared_data/deseq_output/preinf_Nat2_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Nat2_noRT_non-targeting_noRT.csv"
+    },
+    "Pars2": {
+      "RT": "shared_data/deseq_output/preinf_Pars2_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Pars2_noRT_non-targeting_noRT.csv"
+    },
+    "Prkdc": {
+      "RT": "shared_data/deseq_output/preinf_Prkdc_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Prkdc_noRT_non-targeting_noRT.csv"
+    },
+    "Rad21": {
+      "RT": "shared_data/deseq_output/preinf_Rad21_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Rad21_noRT_non-targeting_noRT.csv"
+    },
+    "Rad51": {
+      "RT": "shared_data/deseq_output/preinf_Rad51_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Rad51_noRT_non-targeting_noRT.csv"
+    },
+    "Rad9a": {
+      "RT": "shared_data/deseq_output/preinf_Rad9a_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Rad9a_noRT_non-targeting_noRT.csv"
+    },
+    "Rpl3": {
+      "RT": "shared_data/deseq_output/preinf_Rpl3_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Rpl3_noRT_non-targeting_noRT.csv"
+    },
+    "Sass6": {
+      "RT": "shared_data/deseq_output/preinf_Sass6_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Sass6_noRT_non-targeting_noRT.csv"
+    },
+    "Sel1l": {
+      "RT": "shared_data/deseq_output/preinf_Sel1l_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Sel1l_noRT_non-targeting_noRT.csv"
+    },
+    "Shc1": {
+      "RT": "shared_data/deseq_output/preinf_Shc1_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Shc1_noRT_non-targeting_noRT.csv"
+    },
+    "Terf1": {
+      "RT": "shared_data/deseq_output/preinf_Terf1_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Terf1_noRT_non-targeting_noRT.csv"
+    },
+    "Trp53bp1": {
+      "RT": "shared_data/deseq_output/preinf_Trp53bp1_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Trp53bp1_noRT_non-targeting_noRT.csv"
+    },
+    "Uqcrb": {
+      "RT": "shared_data/deseq_output/preinf_Uqcrb_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Uqcrb_noRT_non-targeting_noRT.csv"
+    },
+    "Uqcrc2": {
+      "RT": "shared_data/deseq_output/preinf_Uqcrc2_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Uqcrc2_noRT_non-targeting_noRT.csv"
+    },
+    "Xrcc3": {
+      "RT": "shared_data/deseq_output/preinf_Xrcc3_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Xrcc3_noRT_non-targeting_noRT.csv"
+    },
+    "Xrcc5": {
+      "RT": "shared_data/deseq_output/preinf_Xrcc5_RT_non-targeting_RT.csv",
+      "noRT": "shared_data/deseq_output/preinf_Xrcc5_noRT_non-targeting_noRT.csv"
+    }
+  },
+  "target_count": 33,
+  "excluded_gene_symbols": [
+    "Aars2",
+    "Abtb1",
+    "Atp5c1",
+    "Atr",
+    "Bard1",
+    "Bcas2",
+    "Bora",
+    "Brca2",
+    "Cdkn1a",
+    "Cdkn2a",
+    "Cenpj",
+    "Chek1",
+    "Cyp19a1",
+    "Dclre1c",
+    "Eif2s1",
+    "Ercc4",
+    "Fanca",
+    "Hsd17b10",
+    "Ifnar1",
+    "Lig4",
+    "Lmo7",
+    "Mcm2",
+    "Mre11a",
+    "Mtor",
+    "Myc",
+    "Nat2",
+    "Pars2",
+    "Prkdc",
+    "Rad21",
+    "Rad51",
+    "Rad9a",
+    "Rpl3",
+    "Rrm1",
+    "Sass6",
+    "Sel1l",
+    "Shc1",
+    "Terf1",
+    "Trp53bp1",
+    "Uqcrb",
+    "Uqcrc2",
+    "Xrcc3",
+    "Xrcc5"
+  ],
+  "input": "gene-level log2 fold changes for targets relative to same-condition non-targeting controls",
+  "feature_axis": "exact case-sensitive shared gene symbols across all input tables; remove all perturbed target symbols; no gene significance or effect-size filtering",
+  "query": "RT treated-condition response profile; reference noRT response profile",
+  "metrics": [
+    "pairwise cosine of same-target reference and query profiles",
+    "centred same-target cosine after equally weighted within-condition target means",
+    "top-1 retrieval of the same target using query versus all references, for raw and centred profiles"
+  ],
+  "null": "10000 uniform seeded permutation of target identities, same permutation for raw and centred; plus-one one-sided Monte Carlo p-values; do not interpret as mouse-level inference",
+  "missing": "Drop only non-finite or absent gene entries identically across all target and condition tables. Stop if <5000 features remain or required columns ambiguous. Retain all eligible target files, no significance-based selection.",
+  "regression": "no learned fit, no tuning, no old result consulted to set method",
+  "limits": "cross-condition biological variation, shared source and same in-vitro engineered tumour line; response supplied by authors aggregate; permutations assume exchangeable target labels; no independent neuron, stroke, single-animal validation or causal claim."
+}

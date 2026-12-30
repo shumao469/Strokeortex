@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "method": "independent scipy cosine distance and recomputation from reduced source files",
+  "data_sha256": "380e75a4da4c396030337d3da5b8aef8d2da95584062f966cd28d750b8b74184",
+  "metrics": {
+    "raw": {
+      "max_abs_cosine_disagreement": 7.549516567451064e-15,
+      "mean_cosine": 0.3185442337556938,
+      "top1": 7
+    },
+    "centred": {
+      "max_abs_cosine_disagreement": 4.551914400963142e-15,
+      "mean_cosine": 0.3630928258387608,
+      "top1": 5
+    }
+  }
+}
