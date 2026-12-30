@@ -1,0 +1,10 @@
+population,samples,eligible,libraries,targets
+ALL,72,11,3,5
+Excitatory Neurons,72,11,3,5
+Inhibitory Neurons,67,10,3,5
+migrating Neurons,72,11,3,5
+Ganglionic eminences,66,7,2,3
+Pericytes,0,0,0,0
+Cortical hem,5,0,0,0
+Microglia,0,0,0,0
+Polydendrocytes,0,0,0,0

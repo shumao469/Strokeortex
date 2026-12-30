@@ -1,0 +1,499 @@
+"sample","population","n"
+"#LSMO164","Excitatory Neurons",474
+"#LSMO163","Inhibitory Neurons",91
+"#LSMO195","migrating Neurons",71
+"#LSMO64","Ganglionic eminences",63
+"#LSMO66","Excitatory Neurons",415
+"#LSMO195","Excitatory Neurons",305
+"#LSMO64","Excitatory Neurons",351
+"#LSMO164","Ganglionic eminences",66
+"#LSMO64","Inhibitory Neurons",56
+"#LSMO66","migrating Neurons",111
+"#LSMO195","Inhibitory Neurons",60
+"#LSMO163","Pericytes",7
+"#LSMO163","Ganglionic eminences",58
+"#LSMO163","Excitatory Neurons",517
+"#LSMO196","Excitatory Neurons",282
+"#LSMO164","migrating Neurons",147
+"#LSMO163","migrating Neurons",145
+"#LSMO164","Inhibitory Neurons",75
+"#LSMO66","Inhibitory Neurons",68
+"#LSMO196","migrating Neurons",64
+"#LSMO196","Inhibitory Neurons",68
+"#LSMO196","Ganglionic eminences",39
+"#LSMO64","migrating Neurons",86
+"#LSMO66","Pericytes",7
+"#LSMO195","Pericytes",1
+"#LSMO195","Ganglionic eminences",26
+"#LSMO64","Cortical hem",9
+"#LSMO66","Ganglionic eminences",40
+"#LSMO163","Cortical hem",14
+"#LSMO66","Cortical hem",4
+"#LSMO164","Pericytes",7
+"#LSMO163","Microglia",2
+"#LSMO164","Cortical hem",15
+"#LSMO164","Microglia",2
+"#LSMO196","Cortical hem",3
+"#LSMO66","Microglia",1
+"#LSMO164","Polydendrocytes",1
+"#LSMO64","Pericytes",4
+"#LSMO196","Microglia",3
+"#LSMO196","Pericytes",3
+"#LSMO64","Microglia",1
+"#LSMO195","Cortical hem",1
+"#LSMO51","Ganglionic eminences",34
+"#LSMO134","Inhibitory Neurons",105
+"#LSMO6","migrating Neurons",531
+"#LSMO382","migrating Neurons",503
+"#LSMO6","Ganglionic eminences",253
+"#LSMO6","Excitatory Neurons",1727
+"#LSMO382","Inhibitory Neurons",138
+"#LSMO382","Excitatory Neurons",1433
+"#LSMO6","Inhibitory Neurons",364
+"#LSMO382","Ganglionic eminences",120
+"#LSMO50","Excitatory Neurons",444
+"#LSMO51","Excitatory Neurons",365
+"#LSMO50","Inhibitory Neurons",86
+"#LSMO3","Excitatory Neurons",471
+"#LSMO3","Ganglionic eminences",54
+"#LSMO3","migrating Neurons",124
+"#LSMO51","migrating Neurons",104
+"#LSMO134","Excitatory Neurons",332
+"#LSMO134","migrating Neurons",100
+"#LSMO3","Inhibitory Neurons",98
+"#LSMO6","Cortical hem",22
+"#LSMO50","Ganglionic eminences",37
+"#LSMO382","Polydendrocytes",3
+"#LSMO51","Inhibitory Neurons",59
+"#LSMO50","migrating Neurons",112
+"#LSMO134","Pericytes",5
+"#LSMO134","Ganglionic eminences",75
+"#LSMO382","Cortical hem",9
+"#LSMO3","Cortical hem",8
+"#LSMO6","Microglia",6
+"#LSMO6","Pericytes",15
+"#LSMO3","Pericytes",2
+"#LSMO50","Microglia",1
+"#LSMO50","Polydendrocytes",3
+"#LSMO50","Cortical hem",4
+"#LSMO382","Pericytes",10
+"#LSMO50","Pericytes",1
+"#LSMO6","Polydendrocytes",3
+"#LSMO3","Microglia",1
+"#LSMO51","Cortical hem",7
+"#LSMO51","Pericytes",1
+"#LSMO51","Polydendrocytes",1
+"#LSMO382","Microglia",3
+"#LSMO134","Cortical hem",1
+"#LSMO207","Excitatory Neurons",359
+"#LSMO55","Excitatory Neurons",319
+"#LSMO129","Excitatory Neurons",329
+"#LSMO54","Excitatory Neurons",323
+"#LSMO54","Inhibitory Neurons",34
+"#LSMO128","Ganglionic eminences",41
+"#LSMO128","Excitatory Neurons",410
+"#LSMO206","migrating Neurons",49
+"#LSMO206","Excitatory Neurons",179
+"#LSMO207","migrating Neurons",109
+"#LSMO128","Inhibitory Neurons",66
+"#LSMO54","Ganglionic eminences",23
+"#LSMO206","Ganglionic eminences",39
+"#LSMO128","migrating Neurons",120
+"#LSMO54","migrating Neurons",104
+"#LSMO129","Ganglionic eminences",44
+"#LSMO55","Inhibitory Neurons",39
+"#LSMO129","Inhibitory Neurons",50
+"#LSMO55","migrating Neurons",99
+"#LSMO207","Inhibitory Neurons",50
+"#LSMO207","Microglia",1
+"#LSMO206","Inhibitory Neurons",17
+"#LSMO55","Ganglionic eminences",24
+"#LSMO129","migrating Neurons",103
+"#LSMO207","Ganglionic eminences",33
+"#LSMO206","Pericytes",2
+"#LSMO128","Microglia",1
+"#LSMO207","Polydendrocytes",1
+"#LSMO54","Cortical hem",5
+"#LSMO55","Cortical hem",5
+"#LSMO207","Cortical hem",5
+"#LSMO129","Cortical hem",2
+"#LSMO55","Pericytes",1
+"#LSMO128","Cortical hem",4
+"#LSMO129","Microglia",1
+"#LSMO128","Pericytes",5
+"#LSMO206","Cortical hem",4
+"#LSMO206","Microglia",1
+"#LSMO128","Polydendrocytes",1
+"#LSMO233","Excitatory Neurons",228
+"#LSMO339","Excitatory Neurons",326
+"#LSMO341","Excitatory Neurons",256
+"#LSMO154","migrating Neurons",93
+"#LSMO154","Excitatory Neurons",299
+"#LSMO232","Excitatory Neurons",218
+"#LSMO339","migrating Neurons",98
+"#LSMO155","Excitatory Neurons",225
+"#LSMO341","migrating Neurons",79
+"#LSMO154","Inhibitory Neurons",49
+"#LSMO233","migrating Neurons",45
+"#LSMO155","migrating Neurons",68
+"#LSMO233","Inhibitory Neurons",22
+"#LSMO155","Ganglionic eminences",35
+"#LSMO339","Cortical hem",3
+"#LSMO341","Inhibitory Neurons",31
+"#LSMO232","Inhibitory Neurons",28
+"#LSMO154","Cortical hem",8
+"#LSMO155","Inhibitory Neurons",38
+"#LSMO232","migrating Neurons",46
+"#LSMO154","Ganglionic eminences",34
+"#LSMO154","Pericytes",3
+"#LSMO341","Microglia",1
+"#LSMO233","Ganglionic eminences",18
+"#LSMO339","Inhibitory Neurons",19
+"#LSMO341","Ganglionic eminences",35
+"#LSMO232","Ganglionic eminences",8
+"#LSMO339","Ganglionic eminences",20
+"#LSMO232","Microglia",1
+"#LSMO155","Microglia",1
+"#LSMO233","Polydendrocytes",3
+"#LSMO232","Cortical hem",4
+"#LSMO232","Pericytes",1
+"#LSMO341","Pericytes",2
+"#LSMO233","Cortical hem",4
+"#LSMO339","Pericytes",1
+"#LSMO155","Pericytes",1
+"#LSMO339","Polydendrocytes",1
+"#LSMO383","Excitatory Neurons",279
+"#LSMO260","migrating Neurons",107
+"#LSMO264","Excitatory Neurons",503
+"#LSMO260","Inhibitory Neurons",29
+"#LSMO264","Ganglionic eminences",90
+"#LSMO264","Inhibitory Neurons",78
+"#LSMO390","Excitatory Neurons",249
+"#LSMO243","Excitatory Neurons",110
+"#LSMO316","Excitatory Neurons",273
+"#LSMO264","migrating Neurons",148
+"#LSMO383","Ganglionic eminences",33
+"#LSMO390","Ganglionic eminences",32
+"#LSMO260","Excitatory Neurons",262
+"#LSMO390","migrating Neurons",107
+"#LSMO260","Ganglionic eminences",29
+"#LSMO316","Inhibitory Neurons",14
+"#LSMO316","migrating Neurons",95
+"#LSMO316","Ganglionic eminences",9
+"#LSMO390","Inhibitory Neurons",23
+"#LSMO260","Microglia",2
+"#LSMO383","migrating Neurons",75
+"#LSMO243","Ganglionic eminences",9
+"#LSMO243","migrating Neurons",36
+"#LSMO383","Inhibitory Neurons",33
+"#LSMO243","Inhibitory Neurons",15
+"#LSMO316","Cortical hem",3
+"#LSMO390","Pericytes",1
+"#LSMO264","Pericytes",7
+"#LSMO264","Cortical hem",8
+"#LSMO264","Microglia",1
+"#LSMO216","Excitatory Neurons",729
+"#LSMO331","Excitatory Neurons",905
+"#LSMO228","Cortical hem",12
+"#LSMO227","Excitatory Neurons",875
+"#LSMO228","Excitatory Neurons",775
+"#LSMO335","migrating Neurons",243
+"#LSMO217","Excitatory Neurons",938
+"#LSMO227","migrating Neurons",177
+"#LSMO335","Inhibitory Neurons",40
+"#LSMO217","migrating Neurons",217
+"#LSMO216","Cortical hem",7
+"#LSMO216","migrating Neurons",174
+"#LSMO335","Excitatory Neurons",674
+"#LSMO331","migrating Neurons",349
+"#LSMO228","Ganglionic eminences",102
+"#LSMO228","Inhibitory Neurons",171
+"#LSMO227","Ganglionic eminences",56
+"#LSMO331","Ganglionic eminences",54
+"#LSMO216","Inhibitory Neurons",103
+"#LSMO217","Ganglionic eminences",89
+"#LSMO216","Ganglionic eminences",86
+"#LSMO331","Inhibitory Neurons",55
+"#LSMO227","Inhibitory Neurons",116
+"#LSMO228","migrating Neurons",142
+"#LSMO217","Inhibitory Neurons",112
+"#LSMO216","Polydendrocytes",1
+"#LSMO227","Polydendrocytes",2
+"#LSMO331","Cortical hem",22
+"#LSMO227","Cortical hem",14
+"#LSMO335","Pericytes",2
+"#LSMO335","Ganglionic eminences",49
+"#LSMO216","Microglia",5
+"#LSMO217","Microglia",5
+"#LSMO228","Pericytes",8
+"#LSMO331","Pericytes",3
+"#LSMO216","Pericytes",7
+"#LSMO217","Polydendrocytes",2
+"#LSMO217","Cortical hem",7
+"#LSMO217","Pericytes",8
+"#LSMO331","Microglia",2
+"#LSMO227","Pericytes",4
+"#LSMO227","Microglia",4
+"#LSMO228","Microglia",3
+"#LSMO335","Polydendrocytes",3
+"#LSMO331","Polydendrocytes",2
+"#LSMO335","Microglia",2
+"#LSMO335","Cortical hem",4
+"#LSMO228","Polydendrocytes",3
+"#LSMO365","migrating Neurons",262
+"#LSMO365","Excitatory Neurons",725
+"#LSMO370","Excitatory Neurons",835
+"#LSMO71","Excitatory Neurons",909
+"#LSMO279","migrating Neurons",259
+"#LSMO276","migrating Neurons",177
+"#LSMO72","Excitatory Neurons",764
+"#LSMO71","Inhibitory Neurons",70
+"#LSMO71","Cortical hem",11
+"#LSMO276","Ganglionic eminences",98
+"#LSMO72","migrating Neurons",249
+"#LSMO72","Ganglionic eminences",124
+"#LSMO279","Excitatory Neurons",805
+"#LSMO276","Excitatory Neurons",502
+"#LSMO365","Inhibitory Neurons",41
+"#LSMO71","migrating Neurons",287
+"#LSMO279","Inhibitory Neurons",97
+"#LSMO365","Ganglionic eminences",28
+"#LSMO370","migrating Neurons",250
+"#LSMO72","Inhibitory Neurons",85
+"#LSMO370","Inhibitory Neurons",74
+"#LSMO71","Ganglionic eminences",105
+"#LSMO370","Ganglionic eminences",76
+"#LSMO365","Cortical hem",5
+"#LSMO72","Polydendrocytes",1
+"#LSMO279","Ganglionic eminences",129
+"#LSMO370","Cortical hem",6
+"#LSMO276","Inhibitory Neurons",32
+"#LSMO71","Pericytes",6
+"#LSMO276","Pericytes",4
+"#LSMO276","Cortical hem",25
+"#LSMO279","Cortical hem",9
+"#LSMO72","Cortical hem",10
+"#LSMO370","Microglia",3
+"#LSMO279","Polydendrocytes",1
+"#LSMO71","Microglia",2
+"#LSMO72","Microglia",3
+"#LSMO279","Pericytes",4
+"#LSMO72","Pericytes",2
+"#LSMO370","Pericytes",2
+"#LSMO279","Microglia",1
+"#LSMO257","Inhibitory Neurons",65
+"#LSMO413","Excitatory Neurons",1000
+"#LS97","Excitatory Neurons",586
+"#LSMO251","migrating Neurons",174
+"#LSMO257","Excitatory Neurons",498
+"#LSMO415","migrating Neurons",162
+"#LS97","migrating Neurons",144
+"#LSMO251","Ganglionic eminences",74
+"#LSMO251","Excitatory Neurons",595
+"#LSMO93","Inhibitory Neurons",65
+"#LSMO415","Excitatory Neurons",550
+"#LSMO251","Cortical hem",6
+"#LSMO93","migrating Neurons",144
+"#LSMO413","migrating Neurons",337
+"#LSMO415","Microglia",1
+"#LSMO93","Ganglionic eminences",67
+"#LSMO257","migrating Neurons",168
+"#LSMO413","Ganglionic eminences",46
+"#LSMO93","Excitatory Neurons",503
+"#LSMO415","Inhibitory Neurons",39
+"#LS97","Ganglionic eminences",86
+"#LSMO415","Ganglionic eminences",49
+"#LSMO251","Polydendrocytes",2
+"#LS97","Inhibitory Neurons",84
+"#LSMO251","Inhibitory Neurons",89
+"#LSMO257","Cortical hem",3
+"#LSMO93","Cortical hem",9
+"#LSMO413","Inhibitory Neurons",72
+"#LSMO257","Ganglionic eminences",66
+"#LSMO93","Pericytes",1
+"#LSMO93","Microglia",3
+"#LS97","Microglia",1
+"#LSMO251","Microglia",1
+"#LSMO415","Cortical hem",7
+"#LSMO251","Pericytes",3
+"#LS97","Pericytes",4
+"#LS97","Cortical hem",7
+"#LSMO413","Microglia",3
+"#LSMO413","Cortical hem",2
+"#LSMO257","Pericytes",5
+"#LSMO415","Pericytes",1
+"#LSMO93","Polydendrocytes",1
+"#LSMO84","Ganglionic eminences",86
+"#LS98","Excitatory Neurons",473
+"#LSMO419","Excitatory Neurons",585
+"#LSMO84","migrating Neurons",162
+"#LSMO420","Excitatory Neurons",692
+"#LSMO420","migrating Neurons",242
+"#LSMO419","migrating Neurons",185
+"#LSMO397","Excitatory Neurons",500
+"#LS98","Inhibitory Neurons",83
+"#LSMO397","Ganglionic eminences",51
+"#LSMO397","migrating Neurons",156
+"#LS98","Polydendrocytes",1
+"#LSMO84","Excitatory Neurons",487
+"#LSMO420","Inhibitory Neurons",44
+"#LS98","migrating Neurons",158
+"#LSMO84","Inhibitory Neurons",94
+"#LS98","Ganglionic eminences",40
+"#LSMO420","Ganglionic eminences",42
+"#LS98","Pericytes",3
+"#LSMO419","Inhibitory Neurons",54
+"#LSMO420","Cortical hem",1
+"#LSMO419","Ganglionic eminences",29
+"#LSMO397","Pericytes",2
+"#LSMO397","Inhibitory Neurons",32
+"#LSMO420","Microglia",2
+"#LSMO84","Pericytes",5
+"#LSMO84","Cortical hem",2
+"#LSMO397","Cortical hem",4
+"#LSMO84","Microglia",3
+"#LSMO420","Pericytes",5
+"#LSMO419","Cortical hem",7
+"#LS98","Microglia",3
+"#LS98","Cortical hem",4
+"#LSMO419","Pericytes",1
+"#LSMO420","Polydendrocytes",1
+"#LSMO358","Excitatory Neurons",386
+"#LSMO442","Excitatory Neurons",758
+"#LSMO112","Inhibitory Neurons",79
+"#LSMO444","Excitatory Neurons",734
+"#LSMO442","Inhibitory Neurons",40
+"#LSMO112","Excitatory Neurons",664
+"#LSMO360","migrating Neurons",165
+"#LSMO444","migrating Neurons",265
+"#LSMO360","Excitatory Neurons",578
+"#LSMO442","migrating Neurons",279
+"#LSMO358","migrating Neurons",154
+"#LSMO112","migrating Neurons",197
+"#LSMO442","Ganglionic eminences",80
+"#LSMO358","Cortical hem",4
+"#LSMO112","Ganglionic eminences",54
+"#LSMO360","Pericytes",2
+"#LSMO360","Inhibitory Neurons",48
+"#LSMO358","Inhibitory Neurons",25
+"#LSMO444","Ganglionic eminences",76
+"#LSMO360","Ganglionic eminences",36
+"#LSMO444","Inhibitory Neurons",38
+"#LSMO358","Microglia",2
+"#LSMO360","Cortical hem",8
+"#LSMO360","Microglia",1
+"#LSMO358","Ganglionic eminences",23
+"#LSMO444","Cortical hem",27
+"#LSMO444","Microglia",2
+"#LSMO444","Pericytes",6
+"#LSMO112","Microglia",2
+"#LSMO112","Cortical hem",3
+"#LSMO358","Polydendrocytes",1
+"#LSMO112","Pericytes",5
+"#LSMO442","Microglia",3
+"#LSMO358","Pericytes",1
+"#LSMO375","Excitatory Neurons",717
+"#LSMO294","migrating Neurons",217
+"#LSMO177","Excitatory Neurons",636
+"#LSMO317","migrating Neurons",272
+"#LSMO290","migrating Neurons",175
+"#LSMO317","Excitatory Neurons",732
+"#LSMO294","Excitatory Neurons",719
+"#LSMO290","Excitatory Neurons",512
+"#LSMO177","Ganglionic eminences",111
+"#LSMO177","migrating Neurons",198
+"#LSMO294","Inhibitory Neurons",52
+"#LSMO177","Inhibitory Neurons",151
+"#LSMO177","Polydendrocytes",2
+"#LSMO375","migrating Neurons",267
+"#LSMO375","Inhibitory Neurons",48
+"#LSMO375","Ganglionic eminences",66
+"#LSMO294","Ganglionic eminences",78
+"#LSMO294","Pericytes",7
+"#LSMO317","Inhibitory Neurons",37
+"#LSMO177","Cortical hem",5
+"#LSMO317","Ganglionic eminences",34
+"#LSMO290","Cortical hem",5
+"#LSMO290","Inhibitory Neurons",17
+"#LSMO375","Pericytes",3
+"#LSMO290","Ganglionic eminences",26
+"#LSMO294","Microglia",3
+"#LSMO294","Cortical hem",6
+"#LSMO317","Pericytes",2
+"#LSMO177","Pericytes",2
+"#LSMO317","Microglia",1
+"#LSMO375","Microglia",2
+"#LSMO290","Microglia",1
+"#LSMO375","Cortical hem",4
+"#LSMO177","Microglia",3
+"#LSMO375","Polydendrocytes",1
+"#LSMO290","Polydendrocytes",1
+"#LSMO294","Polydendrocytes",1
+"#LSMO188","Inhibitory Neurons",142
+"#LSMO450","Excitatory Neurons",1175
+"#LSMO295","Excitatory Neurons",928
+"#LSMO448","Excitatory Neurons",1217
+"#LSMO188","migrating Neurons",319
+"#LSMO189","Ganglionic eminences",190
+"#LSMO188","Excitatory Neurons",932
+"#LSMO189","Excitatory Neurons",844
+"#LSMO303","Ganglionic eminences",69
+"#LSMO303","Excitatory Neurons",1099
+"#LSMO295","Inhibitory Neurons",77
+"#LSMO448","migrating Neurons",229
+"#LSMO295","Ganglionic eminences",70
+"#LSMO303","Cortical hem",15
+"#LSMO303","migrating Neurons",333
+"#LSMO448","Inhibitory Neurons",135
+"#LSMO295","migrating Neurons",275
+"#LSMO450","migrating Neurons",257
+"#LSMO450","Cortical hem",16
+"#LSMO189","migrating Neurons",239
+"#LSMO188","Ganglionic eminences",144
+"#LSMO448","Cortical hem",22
+"#LSMO189","Inhibitory Neurons",210
+"#LSMO295","Pericytes",7
+"#LSMO450","Inhibitory Neurons",85
+"#LSMO189","Cortical hem",6
+"#LSMO188","Cortical hem",2
+"#LSMO450","Microglia",5
+"#LSMO188","Microglia",1
+"#LSMO303","Inhibitory Neurons",65
+"#LSMO295","Cortical hem",8
+"#LSMO450","Pericytes",5
+"#LSMO188","Pericytes",3
+"#LSMO450","Ganglionic eminences",4
+"#LSMO295","Microglia",4
+"#LSMO188","Polydendrocytes",1
+"#LSMO189","Pericytes",7
+"#LSMO448","Pericytes",7
+"#LSMO448","Ganglionic eminences",8
+"#LSMO303","Microglia",3
+"#LSMO303","Pericytes",3
+"#LSMO448","Microglia",6
+"#LSMO448","Polydendrocytes",1
+"#LSMO189","Polydendrocytes",1
+"#LSMO402","Excitatory Neurons",759
+"#LSMO402","migrating Neurons",247
+"#LSMO274","Inhibitory Neurons",147
+"#LSMO73","Excitatory Neurons",892
+"#LSMO402","Ganglionic eminences",73
+"#LSMO274","Ganglionic eminences",74
+"#LSMO274","Excitatory Neurons",618
+"#LSMO73","migrating Neurons",291
+"#LSMO73","Inhibitory Neurons",323
+"#LSMO274","migrating Neurons",194
+"#LSMO73","Ganglionic eminences",143
+"#LSMO402","Inhibitory Neurons",175
+"#LSMO402","Polydendrocytes",1
+"#LSMO73","Cortical hem",19
+"#LSMO274","Cortical hem",2
+"#LSMO402","Cortical hem",3
+"#LSMO402","Pericytes",2
+"#LSMO73","Microglia",5
+"#LSMO73","Pericytes",9
+"#LSMO274","Microglia",2
+"#LSMO274","Pericytes",2
+"#LSMO274","Polydendrocytes",1
+"#LSMO402","Microglia",2
+"#LSMO73","Polydendrocytes",1

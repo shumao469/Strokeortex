@@ -1,0 +1,414 @@
+"sample","population","n"
+"GN22/4298","Excitatory Neurons",681
+"GN3F/22/2605","Excitatory Neurons",765
+"GN22/4701","Inhibitory Neurons",534
+"GN22/4701","Excitatory Neurons",1112
+"GN3F/22/2758","Glial cells",132
+"GN3F/22/2758","Excitatory Neurons",667
+"GN22/4794","Glial cells",101
+"GN22/4794","Excitatory Neurons",717
+"GN3F/22/2605","Inhibitory Neurons",164
+"GN22/4701","Hippocampus",198
+"GN22/4794","Endothelial cells",53
+"GN22/4701","migrating Neurons",51
+"GN22/4701","Glial cells",249
+"GN3F/22/2605","Glial cells",120
+"GN22/4794","Inhibitory Neurons",200
+"GN22/4298","Glial cells",120
+"GN3F/22/2605","Hippocampus",66
+"GN3F/22/2758","Inhibitory Neurons",205
+"GN22/4298","Hippocampus",81
+"GN22/4298","Inhibitory Neurons",214
+"GN22/4701","Endothelial cells",103
+"GN22/4794","migrating Neurons",21
+"GN3F/22/2758","migrating Neurons",14
+"GN3F/22/2605","Endothelial cells",29
+"GN22/4794","Hippocampus",60
+"GN3F/22/2758","Endothelial cells",48
+"GN22/4298","Endothelial cells",63
+"GN3F/22/2758","Hippocampus",40
+"GN3F/22/2605","migrating Neurons",2
+"GN22/4298","migrating Neurons",23
+"GN22/5361","Inhibitory Neurons",388
+"#GN22/3F/2780","Glial cells",451
+"#GN22/3F/2777","Excitatory Neurons",1382
+"GN22/5361","Excitatory Neurons",844
+"#GN22/3F/2777","Glial cells",515
+"GN22/5364","Excitatory Neurons",320
+"#GN22/3F/2780","Excitatory Neurons",630
+"GN22/5232","Inhibitory Neurons",181
+"#GN22/3F/2780","Endothelial cells",88
+"GN22/5364","Glial cells",102
+"#GN22/3F/2777","migrating Neurons",41
+"#GN22/3F/2777","Inhibitory Neurons",337
+"GN22/5361","Glial cells",211
+"GN22/5232","Glial cells",150
+"#GN22/3F/2777","Endothelial cells",78
+"GN22/5361","Hippocampus",58
+"GN22/5361","migrating Neurons",30
+"GN22/5364","Inhibitory Neurons",163
+"GN22/5361","Endothelial cells",125
+"GN22/5232","Excitatory Neurons",408
+"#GN22/3F/2780","Inhibitory Neurons",175
+"GN22/5364","Endothelial cells",75
+"#GN22/3F/2777","Hippocampus",220
+"GN22/5232","Hippocampus",68
+"GN22/5232","migrating Neurons",25
+"GN22/5364","Hippocampus",27
+"#GN22/3F/2780","Hippocampus",57
+"GN22/5364","migrating Neurons",25
+"GN22/5232","Endothelial cells",100
+"#GN22/3F/2780","migrating Neurons",12
+"GN3F/22/2390","Glial cells",148
+"GN3F/22/2390","Excitatory Neurons",466
+"GN22/5558","Excitatory Neurons",423
+"GN3F/22/2852","Endothelial cells",56
+"GN3F/22/2840","Excitatory Neurons",803
+"GN3F/22/2965","Excitatory Neurons",463
+"GN3F/22/2840","Endothelial cells",101
+"GN3F/22/2840","Glial cells",184
+"GN3F/22/2840","Inhibitory Neurons",312
+"GN3F/22/2852","Excitatory Neurons",345
+"GN3F/22/2390","migrating Neurons",30
+"GN22/5558","Inhibitory Neurons",158
+"GN3F/22/2840","migrating Neurons",52
+"GN22/5558","Glial cells",64
+"GN22/5558","Endothelial cells",63
+"GN3F/22/2852","Inhibitory Neurons",123
+"GN3F/22/2390","Endothelial cells",67
+"GN3F/22/2390","Inhibitory Neurons",259
+"GN3F/22/2965","Inhibitory Neurons",215
+"GN3F/22/2852","Glial cells",107
+"GN3F/22/2965","migrating Neurons",19
+"GN3F/22/2965","Endothelial cells",53
+"GN22/5558","Hippocampus",82
+"GN22/5558","migrating Neurons",21
+"GN3F/22/2390","Hippocampus",74
+"GN3F/22/2965","Glial cells",86
+"GN3F/22/2840","Hippocampus",81
+"GN3F/22/2965","Hippocampus",74
+"GN3F/22/2852","Hippocampus",63
+"GN3F/22/2852","migrating Neurons",13
+"GN3F/22/2656","Inhibitory Neurons",117
+"GN3F/22/2102","Excitatory Neurons",256
+"GN3F/22/2102","migrating Neurons",7
+"GN3F/22/2656","Hippocampus",39
+"GN3F/22/2099","Inhibitory Neurons",134
+"GN3F/22/2656","Glial cells",105
+"GN3F/22/2102","Glial cells",91
+"GN3F/22/2652","Excitatory Neurons",254
+"GN3F/22/2099","Excitatory Neurons",350
+"GN3F/22/2656","Endothelial cells",42
+"GN3F/22/2102","Inhibitory Neurons",106
+"GN3F/22/2652","Hippocampus",56
+"GN3F/22/1974","Excitatory Neurons",197
+"GN3F/22/2099","Glial cells",128
+"GN3F/22/2030","Excitatory Neurons",214
+"GN3F/22/2656","Excitatory Neurons",279
+"GN3F/22/2652","Inhibitory Neurons",134
+"GN3F/22/2099","Hippocampus",19
+"GN3F/22/1974","Inhibitory Neurons",73
+"GN3F/22/2656","migrating Neurons",8
+"GN3F/22/1974","Glial cells",85
+"GN3F/22/2030","Inhibitory Neurons",81
+"GN3F/22/1974","Endothelial cells",19
+"GN3F/22/2652","Glial cells",79
+"GN3F/22/2030","Glial cells",78
+"GN3F/22/1974","Hippocampus",12
+"GN3F/22/2102","Hippocampus",16
+"GN3F/22/2030","Hippocampus",21
+"GN3F/22/2652","migrating Neurons",15
+"GN3F/22/2099","Endothelial cells",14
+"GN3F/22/2102","Endothelial cells",11
+"GN3F/22/2652","Endothelial cells",24
+"GN3F/22/2030","Endothelial cells",20
+"GN3F/22/2030","migrating Neurons",7
+"GN3F/22/2099","migrating Neurons",9
+"GN3F/22/1974","migrating Neurons",1
+"GN3F/22/3095","Inhibitory Neurons",120
+"GN3F/22/2660","Inhibitory Neurons",106
+"324893","Glial cells",86
+"GN3F/22/3095","Hippocampus",56
+"GN3F/22/2153","Endothelial cells",21
+"GN3F/22/2839","Glial cells",90
+"GN3F/22/2153","Excitatory Neurons",256
+"GN3F/22/2153","Inhibitory Neurons",99
+"324891","Excitatory Neurons",191
+"GN3F/22/3095","Glial cells",129
+"GN3F/22/2660","Excitatory Neurons",276
+"GN3F/22/2153","Glial cells",82
+"324891","Inhibitory Neurons",89
+"GN3F/22/2839","Inhibitory Neurons",98
+"GN3F/22/2839","Excitatory Neurons",237
+"GN3F/22/3095","Excitatory Neurons",317
+"324891","Glial cells",77
+"324893","Excitatory Neurons",166
+"GN3F/22/3095","migrating Neurons",25
+"324891","Hippocampus",28
+"GN3F/22/2660","Glial cells",67
+"324891","Endothelial cells",32
+"GN3F/22/2839","Hippocampus",22
+"324893","Inhibitory Neurons",52
+"324891","migrating Neurons",7
+"GN3F/22/2839","Endothelial cells",25
+"GN3F/22/2660","Hippocampus",32
+"GN3F/22/2660","Endothelial cells",27
+"GN3F/22/2839","migrating Neurons",14
+"GN3F/22/3095","Endothelial cells",37
+"324893","Endothelial cells",8
+"GN3F/22/2153","Hippocampus",16
+"GN3F/22/2153","migrating Neurons",8
+"GN3F/22/2660","migrating Neurons",11
+"324893","Hippocampus",5
+"324893","migrating Neurons",2
+"GN3F/22/3099","Excitatory Neurons",822
+"GN22/4096","Endothelial cells",43
+"GN22/3F/2476","migrating Neurons",32
+"GN3F/22/3104","Endothelial cells",39
+"GN3F/22/3104","Glial cells",171
+"GN3F/22/3099","migrating Neurons",31
+"GN22/3F/2476","Excitatory Neurons",501
+"GN22/3F/2476","Hippocampus",94
+"GN22/3F/2476","Inhibitory Neurons",233
+"GN3F/22/3104","Excitatory Neurons",485
+"GN22/4097","Excitatory Neurons",512
+"GN3F/22/3099","Hippocampus",101
+"GN22/3F/2474","Glial cells",175
+"GN22/4096","Excitatory Neurons",371
+"GN3F/22/3099","Inhibitory Neurons",294
+"GN22/3F/2474","migrating Neurons",14
+"GN22/4097","Endothelial cells",55
+"GN22/4097","Glial cells",187
+"GN22/4097","Inhibitory Neurons",142
+"GN22/4096","Glial cells",117
+"GN22/3F/2474","Inhibitory Neurons",201
+"GN22/3F/2474","Excitatory Neurons",373
+"GN3F/22/3099","Endothelial cells",68
+"GN3F/22/3099","Glial cells",219
+"GN3F/22/3104","Inhibitory Neurons",189
+"GN22/4097","migrating Neurons",8
+"GN22/3F/2476","Endothelial cells",39
+"GN22/3F/2476","Glial cells",144
+"GN22/4096","Hippocampus",25
+"GN3F/22/3104","migrating Neurons",35
+"GN22/4096","Inhibitory Neurons",112
+"GN3F/22/3104","Hippocampus",57
+"GN22/4097","Hippocampus",42
+"GN22/3F/2474","Endothelial cells",56
+"GN22/4096","migrating Neurons",21
+"GN22/3F/2474","Hippocampus",42
+"GN3F/22/2158","Excitatory Neurons",286
+"GN3F/22/2160","Inhibitory Neurons",140
+"GN22/4291","Hippocampus",29
+"GN22/4188","Excitatory Neurons",194
+"GN3F/22/2160","Excitatory Neurons",333
+"GN22/4291","Inhibitory Neurons",87
+"GN22/4188","Glial cells",100
+"GN22/3951","Hippocampus",11
+"GN22/3951","Glial cells",85
+"GN3F/22/2160","Glial cells",112
+"GN22/4909","Hippocampus",24
+"GN3F/22/2158","Inhibitory Neurons",117
+"GN22/4909","Excitatory Neurons",254
+"GN22/3951","Excitatory Neurons",210
+"GN22/4291","Excitatory Neurons",211
+"GN3F/22/2160","Hippocampus",53
+"GN22/3951","Inhibitory Neurons",100
+"GN22/4291","Endothelial cells",44
+"GN22/4188","migrating Neurons",15
+"GN22/4291","Glial cells",145
+"GN22/4909","Glial cells",89
+"GN3F/22/2158","Glial cells",128
+"GN3F/22/2158","migrating Neurons",16
+"GN22/4188","Inhibitory Neurons",116
+"GN22/4188","Hippocampus",38
+"GN22/4909","Endothelial cells",26
+"GN3F/22/2160","Endothelial cells",28
+"GN22/4909","migrating Neurons",6
+"GN22/4909","Inhibitory Neurons",137
+"GN22/4188","Endothelial cells",22
+"GN22/3951","Endothelial cells",17
+"GN22/3951","migrating Neurons",5
+"GN3F/22/2158","Hippocampus",47
+"GN22/4291","migrating Neurons",21
+"GN3F/22/2158","Endothelial cells",22
+"GN3F/22/2160","migrating Neurons",7
+"GN3F/22/2607","Excitatory Neurons",193
+"#GN22/3F/2682","Excitatory Neurons",292
+"GN3F/22/2027","Excitatory Neurons",283
+"#GN22/3F/2687","Glial cells",117
+"#GN22/3F/2682","Inhibitory Neurons",122
+"GN3F/22/2607","Glial cells",131
+"324883","Glial cells",127
+"GN3F/22/2027","Endothelial cells",21
+"GN3F/22/2607","Inhibitory Neurons",98
+"324883","migrating Neurons",13
+"#GN22/3F/2682","Glial cells",109
+"#GN22/3F/2687","Inhibitory Neurons",88
+"#GN22/3F/2687","Excitatory Neurons",239
+"325073","Glial cells",90
+"GN3F/22/2027","Inhibitory Neurons",138
+"GN3F/22/2027","Hippocampus",45
+"324883","Hippocampus",23
+"325073","Excitatory Neurons",176
+"GN3F/22/2607","Hippocampus",16
+"325073","Inhibitory Neurons",62
+"324883","Excitatory Neurons",175
+"325073","Hippocampus",5
+"GN3F/22/2027","Glial cells",93
+"#GN22/3F/2682","Hippocampus",28
+"324883","Inhibitory Neurons",73
+"GN3F/22/2607","Endothelial cells",28
+"#GN22/3F/2687","Hippocampus",14
+"325073","Endothelial cells",15
+"GN3F/22/2027","migrating Neurons",15
+"#GN22/3F/2687","migrating Neurons",8
+"#GN22/3F/2682","Endothelial cells",18
+"324883","Endothelial cells",28
+"#GN22/3F/2687","Endothelial cells",52
+"#GN22/3F/2682","migrating Neurons",6
+"325073","migrating Neurons",2
+"GN3F/22/2607","migrating Neurons",3
+"GN22/4907","Excitatory Neurons",494
+"GN3F/22/2176","Excitatory Neurons",490
+"GN22/4890","Hippocampus",76
+"GN22/4890","Glial cells",181
+"GN3F/22/2176","Inhibitory Neurons",192
+"327556","Glial cells",125
+"327556","Inhibitory Neurons",153
+"324727","Inhibitory Neurons",148
+"324727","Glial cells",155
+"327556","Excitatory Neurons",466
+"GN22/4890","Excitatory Neurons",478
+"324727","Excitatory Neurons",338
+"GN3F/22/2176","Glial cells",149
+"GN22/4907","Inhibitory Neurons",195
+"GN3F/22/2830","Excitatory Neurons",255
+"GN22/4907","Hippocampus",87
+"GN22/4907","Endothelial cells",29
+"GN3F/22/2830","Inhibitory Neurons",115
+"GN3F/22/2830","Glial cells",128
+"GN3F/22/2176","Hippocampus",86
+"GN22/4907","Glial cells",165
+"GN3F/22/2830","Hippocampus",27
+"GN22/4890","Inhibitory Neurons",226
+"327556","Hippocampus",34
+"GN22/4890","migrating Neurons",38
+"324727","migrating Neurons",13
+"GN22/4890","Endothelial cells",55
+"324727","Hippocampus",46
+"GN3F/22/2176","migrating Neurons",32
+"327556","Endothelial cells",41
+"GN22/4907","migrating Neurons",43
+"GN3F/22/2830","migrating Neurons",17
+"GN3F/22/2830","Endothelial cells",23
+"327556","migrating Neurons",13
+"GN3F/22/2176","Endothelial cells",32
+"324727","Endothelial cells",45
+"GN3F/2752","Excitatory Neurons",277
+"GN3F/2752","Glial cells",102
+"GN22/5251","Excitatory Neurons",346
+"GN3F/2752","Hippocampus",34
+"GN23/444","Glial cells",101
+"GN23/444","Excitatory Neurons",242
+"GN22/5252","Glial cells",119
+"GN3F/2828","Glial cells",126
+"GN22/5252","Inhibitory Neurons",125
+"GN3F/2752","Inhibitory Neurons",138
+"GN22/313","Excitatory Neurons",188
+"GN23/444","Inhibitory Neurons",120
+"GN22/5251","Glial cells",98
+"GN22/5251","Inhibitory Neurons",111
+"GN3F/2828","Excitatory Neurons",328
+"GN22/5252","Excitatory Neurons",397
+"GN23/444","Endothelial cells",34
+"GN3F/2828","migrating Neurons",23
+"GN3F/2828","Inhibitory Neurons",109
+"GN22/313","Glial cells",53
+"GN3F/2752","migrating Neurons",13
+"GN22/5252","Endothelial cells",38
+"GN23/444","Hippocampus",36
+"GN22/313","Inhibitory Neurons",80
+"GN22/5251","migrating Neurons",14
+"GN3F/2752","Endothelial cells",46
+"GN22/5251","Hippocampus",36
+"GN22/5252","Hippocampus",8
+"GN22/5251","Endothelial cells",28
+"GN3F/2828","Hippocampus",44
+"GN3F/2828","Endothelial cells",18
+"GN23/444","migrating Neurons",4
+"GN22/313","Endothelial cells",15
+"GN22/5252","migrating Neurons",5
+"GN22/313","Hippocampus",5
+"GN23/5663","Hippocampus",45
+"GN3F/22/188","Glial cells",139
+"GN23/252","Excitatory Neurons",296
+"GN23/447","Glial cells",121
+"GN23/252","Inhibitory Neurons",170
+"GN23/5663","Excitatory Neurons",258
+"GN23/447","Excitatory Neurons",368
+"GN3F/22/2823","Excitatory Neurons",269
+"GN23/252","Glial cells",110
+"GN3F/22/188","Inhibitory Neurons",164
+"GN23/447","Inhibitory Neurons",172
+"GN23/86","Excitatory Neurons",350
+"GN23/86","Glial cells",101
+"GN3F/22/2823","Inhibitory Neurons",109
+"GN3F/22/188","Excitatory Neurons",319
+"GN23/5663","Glial cells",120
+"GN23/252","Endothelial cells",20
+"GN23/5663","Inhibitory Neurons",120
+"GN3F/22/2823","Glial cells",73
+"GN3F/22/188","Hippocampus",59
+"GN23/86","Inhibitory Neurons",123
+"GN23/447","Endothelial cells",13
+"GN23/447","migrating Neurons",27
+"GN23/5663","migrating Neurons",28
+"GN23/252","Hippocampus",29
+"GN23/447","Hippocampus",56
+"GN3F/22/2823","Hippocampus",30
+"GN23/86","Hippocampus",36
+"GN23/252","migrating Neurons",11
+"GN3F/22/188","Endothelial cells",31
+"GN23/5663","Endothelial cells",24
+"GN3F/22/2823","Endothelial cells",18
+"GN3F/22/2823","migrating Neurons",19
+"GN23/86","migrating Neurons",22
+"GN23/86","Endothelial cells",31
+"GN3F/22/188","migrating Neurons",10
+"#23/529","Inhibitory Neurons",252
+"#23/728","Glial cells",182
+"#23/452","Glial cells",146
+"#23/88","Inhibitory Neurons",247
+"#23/88","Excitatory Neurons",419
+"#23/452","Excitatory Neurons",492
+"#22/2922","Excitatory Neurons",427
+"#23/1504","Excitatory Neurons",676
+"#23/529","Excitatory Neurons",624
+"#23/452","Inhibitory Neurons",177
+"#23/88","Glial cells",191
+"#23/529","Endothelial cells",19
+"#23/529","Hippocampus",97
+"#23/728","Inhibitory Neurons",243
+"#23/88","Hippocampus",79
+"#23/1504","Inhibitory Neurons",226
+"#22/2922","Inhibitory Neurons",134
+"#23/728","Excitatory Neurons",492
+"#23/1504","Glial cells",208
+"#23/529","Glial cells",150
+"#23/529","migrating Neurons",36
+"#22/2922","Glial cells",199
+"#23/1504","Hippocampus",51
+"#22/2922","Hippocampus",41
+"#23/728","migrating Neurons",32
+"#22/2922","Endothelial cells",39
+"#23/88","Endothelial cells",62
+"#23/1504","migrating Neurons",28
+"#23/728","Hippocampus",72
+"#23/728","Endothelial cells",60
+"#23/452","migrating Neurons",30
+"#23/1504","Endothelial cells",31
+"#23/452","Hippocampus",100
+"#22/2922","migrating Neurons",13
+"#23/452","Endothelial cells",13
+"#23/88","migrating Neurons",20

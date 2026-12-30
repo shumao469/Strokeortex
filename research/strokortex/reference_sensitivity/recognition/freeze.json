@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-30T12:27:09+08:00",
+  "local": {
+    "run.py": "2292a5f2a4c1f3aaf8942effb0b95de598148c9e2bdad2a9d108302f6a8aca7b",
+    "protocol.md": "275906ec8efd408939898d2143de20824a840617df8806f6afb0357b5f92a058"
+  },
+  "inputs": {
+    "keys": "f8cca9e299c943beda5e8069dab61b90d40289381824ba6525c075420b1d7851",
+    "genes": "5e12e7d835bc8ddcfcf55fda049899df3bdf33be8a450cd8d51936f4432084d5",
+    "rna": "795ff8316977a26f4dcf9b04faa826ebfa02b94f38265411c2c4892729d41dde"
+  },
+  "external_opened": false,
+  "prior_development_observed": true,
+  "seed": 2026123003,
+  "shuffles": 19,
+  "methods": [
+    "centroid",
+    "centered",
+    "nearest",
+    "ridge"
+  ],
+  "alpha": [
+    0.05,
+    0.01,
+    0.1,
+    0.2,
+    1.0
+  ],
+  "scope": "Historical restricted TRAIN only"
+}

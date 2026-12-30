@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-30T12:26:20+08:00",
+  "pins": {
+    "protocol.md": "c373343edefc34f09d4e52d99222a704e83177708fb38dda73868ffaf21059b7",
+    "sources.json": "c4e98dad1b7e2bf148a0942485316c8e02bde609304ebe36b1769a2cf2c155be",
+    "guide_map.tsv": "ca872adf670a470b43dab29dd35c62b2fb0460967bcfa4377b701a2c0ef9dd78",
+    "prepare.py": "52c9b0c8f3226c90c2a42d1f5e6c9b719b82e35c5fe32c185c61acca03ef9eb6",
+    "forecast.py": "da5311dee51bd33337768d90cf90f3efe6322473d59fb6683b8c9c1d06236f8b",
+    "expected_mode.tsv": "aa30c8832d0b01f04d788f833093f594afa785ed484f759476301a77e24d53dc",
+    "expected_definition.tsv": "61f1da2f66c26d3c6ea39943815053a9467a843bc5648cec15f57e559890782c"
+  },
+  "scipy": "1.16.3",
+  "numpy": "2.5.5",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "draws": 16,
+  "arms": [
+    "random",
+    "depth",
+    "guides",
+    "joint",
+    "all_reference",
+    "all_positive_and_reference",
+    "historical_joint"
+  ]
+}

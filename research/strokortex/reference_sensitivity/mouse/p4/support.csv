@@ -1,0 +1,8 @@
+population,samples,eligible,libraries,targets
+ALL,69,12,3,6
+Excitatory Neurons,69,12,3,6
+Inhibitory Neurons,69,12,3,6
+Glial cells,69,12,3,6
+Hippocampus,58,7,3,5
+Endothelial cells,56,7,3,5
+migrating Neurons,28,0,0,0

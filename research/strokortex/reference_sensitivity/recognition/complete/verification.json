@@ -1,0 +1,10 @@
+{
+  "maximum_absolute_score_error": 2.7755575615628914e-16,
+  "rank_vectors": 5544,
+  "inner_cutoffs": 400,
+  "summary_rows": 484,
+  "elapsed_s": 6.89685499999905,
+  "audit": "a1c39e2fe8009204303ac58e528d1585a1f3d34bc44782f87d0ebe1a3e3a6767",
+  "code": "f45980d7b04279710cab7e1e070e065c5812fc2b5317e4b74dd963dfb002c77a",
+  "external_test_opened": false
+}

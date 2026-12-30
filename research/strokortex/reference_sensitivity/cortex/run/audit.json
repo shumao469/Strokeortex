@@ -1,0 +1,53 @@
+{
+  "score_sha256": "eb5c3bba87797789f4ccc13aa3117e838db9d7200115200cd2e9c031e12d8426",
+  "input_freeze_sha256": "a9180bf6a1bd6bfd92bd9a4b835c22c4979487df5f4bfa0fe042586279d49fa0",
+  "started": "2026-12-30T12:28:44+08:00",
+  "qc": {
+    "total": 127639,
+    "pass_qc": 95558,
+    "classified": 45421,
+    "guide_assignments": 29174,
+    "other_guide": 28852
+  },
+  "reference_draw_checks": 19392,
+  "full": {
+    "rows": 294,
+    "comparisons": 1764,
+    "max_abs": 0.0
+  },
+  "marker": {
+    "rows": 1248,
+    "comparisons": 33696,
+    "max_abs": 2.2551405187698492e-17
+  },
+  "controlled": [
+    {
+      "scheme": "batch",
+      "gain_difference_pp": -57.491157557029915,
+      "zero_change_pct": -82.51776579541269,
+      "model_change_pct": -63.43911797549981
+    },
+    {
+      "scheme": "prefix",
+      "gain_difference_pp": -62.86627791010853,
+      "zero_change_pct": -83.69553885588394,
+      "model_change_pct": -61.4815691849328
+    }
+  ],
+  "finished": "2026-12-30T12:29:16+08:00",
+  "elapsed_s": 32.939,
+  "prepare_s": 130.408,
+  "outputs": {
+    "controlled_by_batch.csv": "202f4ea14030c7d5816f8509b2c7573516f95ddbcc256cc86add0eb15b700ffd",
+    "controlled_by_draw.csv": "1790f4ef662b54b9378c9fd091d00b023309420882720ded31d0d6a417d2cdac",
+    "controlled_by_marker_draw.csv": "df859f74743683e9dd0ffb3d335f073f903fa86024b1e0a0b38803457d92a3d8",
+    "controlled_summary.csv": "e01e632af4924a951105b8b7cb3cb8466e1c6437ec0b7101dd1df3d029dc0902",
+    "full_summary.csv": "02ba45de68d7db7883aa42ceb01e0354a76355984070e7b0ed92a4a06580791d",
+    "full_units.csv": "3a2e308e8cebcbaf25b7854d9f2de734c0f288ff6ab9449d0026e04629436d83",
+    "marker_by_batch.csv": "fb0369488e0f543c28e4b54c10d41d90e7ee71598c13823a72186ebc70bb305b",
+    "marker_summary.csv": "32e03c5d4591521d398f8691c5a15932079e423622acd632fd3448a8c15abf96",
+    "marker_units.csv": "4dce5cd86b539bcc0706b007016eac6fedd104d91ad2fb48868e1e10416e9775",
+    "primary_contrasts.csv": "4890b77be0d69bcdd41e7c88fdcad4384c44c8ec247b25628dbedb046607bda9",
+    "support.csv": "d33b38cb08d603ac7b94affb1522a46024eddd8846131610b3835bdfd4222661"
+  }
+}

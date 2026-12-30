@@ -1,0 +1,74 @@
+{
+  "age": "p14",
+  "stamp": "2026-12-30T12:41:34.177337+08:00",
+  "measured_genes": 32285,
+  "masked": [
+    "Cul3",
+    "Trip12",
+    "Hnrnpu",
+    "Ash1l",
+    "Setd5",
+    "Bckdk",
+    "Kdm6b",
+    "Usp7",
+    "Wac",
+    "Kmt5b",
+    "Ptchd1"
+  ],
+  "scored_genes": 32274,
+  "sample_counts": {
+    "population": "ALL",
+    "samples": 74,
+    "eligible": 12,
+    "libraries": 5,
+    "targets": 9
+  },
+  "nuclei": 59974,
+  "max_gram_error": 7.077671781985373e-16,
+  "rows": 585,
+  "seconds": 11.175970099982806,
+  "seal": "2ebf13a87291f4725f2ff3e5e39f200410d960918120863b8ed22de4628c278c",
+  "losses": "cf448bbd63a95d7b6bb7ce78fc99c55cdafa0e51023f6a424e2e34400821d52c",
+  "primary": [
+    {
+      "population": "ALL",
+      "split": "library_target",
+      "method": "shared",
+      "reference": "A",
+      "omit": "ALL",
+      "libraries": 5,
+      "n": 12,
+      "fallbacks": 0,
+      "zero": 0.0009358386280564158,
+      "model": 0.0010694569371377644,
+      "gain_pct": -14.277921970249508
+    },
+    {
+      "population": "ALL",
+      "split": "library_target",
+      "method": "shared",
+      "reference": "B",
+      "omit": "ALL",
+      "libraries": 5,
+      "n": 12,
+      "fallbacks": 0,
+      "zero": 0.000870720024547726,
+      "model": 0.0010925160031092305,
+      "gain_pct": -25.472709057852548
+    },
+    {
+      "population": "ALL",
+      "split": "library_target",
+      "method": "shared",
+      "reference": "C",
+      "omit": "ALL",
+      "libraries": 5,
+      "n": 12,
+      "fallbacks": 0,
+      "zero": 0.0009568194963187192,
+      "model": 0.0011777049870473296,
+      "gain_pct": -23.085387743294138
+    }
+  ],
+  "repeatability": "Shared reference animals induce dependence. Omission ranges describe sensitivity only."
+}

@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-30T12:32:40.953439+08:00",
+  "sha256": {
+    "mouse/protocol.md": "dfb47ff816fb35efff9f52abd232899f2f0c7c9f8f10940180355fbbd0e54b2b",
+    "screen/GSE328363_samples.csv": "10efbb32e974d506abcee5b37020fa3e23baf9b5cbf49f90b72878fb85ab41ba",
+    "screen/GSE328363_sample_list.xlsx": "a8aca959723d88a88ab1b1e86d3cf7cc547190e574593f974d2d10308864259f",
+    "screen/GSE328363_feature_README.txt": "b19530795c8e2c04c2338b44770e4b1040eb151f1c6ccb84196ea5981beb2a68",
+    "../source_role_registry.json": "af18614d5b158e1f6b22811e4d588f3f3c6ecd7182cda0f0fa547ec4716a1f1f"
+  }
+}

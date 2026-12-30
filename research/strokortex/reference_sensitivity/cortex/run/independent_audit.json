@@ -1,0 +1,18 @@
+{
+  "tables": 11,
+  "checked_entries": 16058,
+  "summary_max_abs_including_percent": 2.5579538487363607e-13,
+  "gram_checks": 32116,
+  "gram_max_abs": 2.688821387764051e-17,
+  "posthoc_fixed_predictions": {
+    "batch": [
+      -66.28674028975487,
+      -53.45482568672648
+    ],
+    "prefix": [
+      -69.87656643517477,
+      -58.840925100240135
+    ]
+  },
+  "elapsed_s": 1.96
+}

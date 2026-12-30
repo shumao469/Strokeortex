@@ -1,0 +1,653 @@
+{
+  "batch": "batch12",
+  "seconds": 4.003,
+  "qc": {
+    "total": 5666,
+    "pass_qc": 4895,
+    "classified": 2399,
+    "guide_assignments": 4177,
+    "other_guide": 4177,
+    "counts": [
+      [
+        [
+          168,
+          343,
+          205,
+          475,
+          273,
+          367,
+          766,
+          355,
+          58,
+          270,
+          437,
+          460
+        ],
+        [
+          3357,
+          2655,
+          3286,
+          2366,
+          2851,
+          2536,
+          1904,
+          2719,
+          4013,
+          3169,
+          2378,
+          2391
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "support": [
+    {
+      "batch": "batch12",
+      "marker": "Slc17a7",
+      "target": "Banf1",
+      "positive": 39,
+      "reference": 359,
+      "pairs": 25
+    },
+    {
+      "batch": "batch12",
+      "marker": "Slc17a7",
+      "target": "Dpf2",
+      "positive": 65,
+      "reference": 283,
+      "pairs": 28
+    },
+    {
+      "batch": "batch12",
+      "marker": "Slc17a7",
+      "target": "Eif1ad",
+      "positive": 53,
+      "reference": 349,
+      "pairs": 31
+    },
+    {
+      "batch": "batch12",
+      "marker": "Slc17a7",
+      "target": "Fxr1",
+      "positive": 107,
+      "reference": 236,
+      "pairs": 32
+    },
+    {
+      "batch": "batch12",
+      "marker": "Slc17a7",
+      "target": "Matr3",
+      "positive": 60,
+      "reference": 301,
+      "pairs": 35
+    },
+    {
+      "batch": "batch12",
+      "marker": "Slc17a7",
+      "target": "Mef2c",
+      "positive": 89,
+      "reference": 251,
+      "pairs": 26
+    },
+    {
+      "batch": "batch12",
+      "marker": "Slc17a7",
+      "target": "Nsd3",
+      "positive": 153,
+      "reference": 209,
+      "pairs": 27
+    },
+    {
+      "batch": "batch12",
+      "marker": "Slc17a7",
+      "target": "Paip2",
+      "positive": 76,
+      "reference": 290,
+      "pairs": 28
+    },
+    {
+      "batch": "batch12",
+      "marker": "Slc17a7",
+      "target": "Rbm26",
+      "positive": 10,
+      "reference": 441,
+      "pairs": 10
+    },
+    {
+      "batch": "batch12",
+      "marker": "Slc17a7",
+      "target": "Rnaseh2c",
+      "positive": 57,
+      "reference": 333,
+      "pairs": 43
+    },
+    {
+      "batch": "batch12",
+      "marker": "Slc17a7",
+      "target": "Scyl1",
+      "positive": 100,
+      "reference": 248,
+      "pairs": 19
+    },
+    {
+      "batch": "batch12",
+      "marker": "Slc17a7",
+      "target": "Srebf1",
+      "positive": 105,
+      "reference": 252,
+      "pairs": 32
+    },
+    {
+      "batch": "batch12",
+      "marker": "Gad1",
+      "target": "Banf1",
+      "positive": 24,
+      "reference": 231,
+      "pairs": 20
+    },
+    {
+      "batch": "batch12",
+      "marker": "Gad1",
+      "target": "Dpf2",
+      "positive": 53,
+      "reference": 174,
+      "pairs": 19
+    },
+    {
+      "batch": "batch12",
+      "marker": "Gad1",
+      "target": "Eif1ad",
+      "positive": 24,
+      "reference": 232,
+      "pairs": 21
+    },
+    {
+      "batch": "batch12",
+      "marker": "Gad1",
+      "target": "Fxr1",
+      "positive": 70,
+      "reference": 154,
+      "pairs": 17
+    },
+    {
+      "batch": "batch12",
+      "marker": "Gad1",
+      "target": "Matr3",
+      "positive": 37,
+      "reference": 207,
+      "pairs": 27
+    },
+    {
+      "batch": "batch12",
+      "marker": "Gad1",
+      "target": "Mef2c",
+      "positive": 62,
+      "reference": 160,
+      "pairs": 26
+    },
+    {
+      "batch": "batch12",
+      "marker": "Gad1",
+      "target": "Nsd3",
+      "positive": 114,
+      "reference": 134,
+      "pairs": 13
+    },
+    {
+      "batch": "batch12",
+      "marker": "Gad1",
+      "target": "Paip2",
+      "positive": 51,
+      "reference": 188,
+      "pairs": 22
+    },
+    {
+      "batch": "batch12",
+      "marker": "Gad1",
+      "target": "Rbm26",
+      "positive": 12,
+      "reference": 296,
+      "pairs": 12
+    },
+    {
+      "batch": "batch12",
+      "marker": "Gad1",
+      "target": "Rnaseh2c",
+      "positive": 42,
+      "reference": 228,
+      "pairs": 27
+    },
+    {
+      "batch": "batch12",
+      "marker": "Gad1",
+      "target": "Scyl1",
+      "positive": 67,
+      "reference": 153,
+      "pairs": 17
+    },
+    {
+      "batch": "batch12",
+      "marker": "Gad1",
+      "target": "Srebf1",
+      "positive": 54,
+      "reference": 151,
+      "pairs": 13
+    },
+    {
+      "batch": "batch12",
+      "marker": "Aqp4",
+      "target": "Banf1",
+      "positive": 17,
+      "reference": 445,
+      "pairs": 15
+    },
+    {
+      "batch": "batch12",
+      "marker": "Aqp4",
+      "target": "Dpf2",
+      "positive": 31,
+      "reference": 342,
+      "pairs": 29
+    },
+    {
+      "batch": "batch12",
+      "marker": "Aqp4",
+      "target": "Eif1ad",
+      "positive": 19,
+      "reference": 442,
+      "pairs": 18
+    },
+    {
+      "batch": "batch12",
+      "marker": "Aqp4",
+      "target": "Fxr1",
+      "positive": 43,
+      "reference": 301,
+      "pairs": 37
+    },
+    {
+      "batch": "batch12",
+      "marker": "Aqp4",
+      "target": "Matr3",
+      "positive": 23,
+      "reference": 366,
+      "pairs": 23
+    },
+    {
+      "batch": "batch12",
+      "marker": "Aqp4",
+      "target": "Mef2c",
+      "positive": 20,
+      "reference": 313,
+      "pairs": 19
+    },
+    {
+      "batch": "batch12",
+      "marker": "Aqp4",
+      "target": "Nsd3",
+      "positive": 66,
+      "reference": 215,
+      "pairs": 54
+    },
+    {
+      "batch": "batch12",
+      "marker": "Aqp4",
+      "target": "Paip2",
+      "positive": 37,
+      "reference": 352,
+      "pairs": 36
+    },
+    {
+      "batch": "batch12",
+      "marker": "Aqp4",
+      "target": "Rbm26",
+      "positive": 3,
+      "reference": 539,
+      "pairs": 3
+    },
+    {
+      "batch": "batch12",
+      "marker": "Aqp4",
+      "target": "Rnaseh2c",
+      "positive": 24,
+      "reference": 418,
+      "pairs": 21
+    },
+    {
+      "batch": "batch12",
+      "marker": "Aqp4",
+      "target": "Scyl1",
+      "positive": 40,
+      "reference": 301,
+      "pairs": 37
+    },
+    {
+      "batch": "batch12",
+      "marker": "Aqp4",
+      "target": "Srebf1",
+      "positive": 30,
+      "reference": 298,
+      "pairs": 26
+    },
+    {
+      "batch": "batch12",
+      "marker": "Olig1",
+      "target": "Banf1",
+      "positive": 4,
+      "reference": 299,
+      "pairs": 4
+    },
+    {
+      "batch": "batch12",
+      "marker": "Olig1",
+      "target": "Dpf2",
+      "positive": 24,
+      "reference": 222,
+      "pairs": 24
+    },
+    {
+      "batch": "batch12",
+      "marker": "Olig1",
+      "target": "Eif1ad",
+      "positive": 9,
+      "reference": 294,
+      "pairs": 7
+    },
+    {
+      "batch": "batch12",
+      "marker": "Olig1",
+      "target": "Fxr1",
+      "positive": 27,
+      "reference": 194,
+      "pairs": 21
+    },
+    {
+      "batch": "batch12",
+      "marker": "Olig1",
+      "target": "Matr3",
+      "positive": 19,
+      "reference": 258,
+      "pairs": 14
+    },
+    {
+      "batch": "batch12",
+      "marker": "Olig1",
+      "target": "Mef2c",
+      "positive": 20,
+      "reference": 227,
+      "pairs": 16
+    },
+    {
+      "batch": "batch12",
+      "marker": "Olig1",
+      "target": "Nsd3",
+      "positive": 57,
+      "reference": 149,
+      "pairs": 37
+    },
+    {
+      "batch": "batch12",
+      "marker": "Olig1",
+      "target": "Paip2",
+      "positive": 21,
+      "reference": 248,
+      "pairs": 20
+    },
+    {
+      "batch": "batch12",
+      "marker": "Olig1",
+      "target": "Rbm26",
+      "positive": 3,
+      "reference": 359,
+      "pairs": 3
+    },
+    {
+      "batch": "batch12",
+      "marker": "Olig1",
+      "target": "Rnaseh2c",
+      "positive": 14,
+      "reference": 286,
+      "pairs": 13
+    },
+    {
+      "batch": "batch12",
+      "marker": "Olig1",
+      "target": "Scyl1",
+      "positive": 26,
+      "reference": 226,
+      "pairs": 23
+    },
+    {
+      "batch": "batch12",
+      "marker": "Olig1",
+      "target": "Srebf1",
+      "positive": 32,
+      "reference": 215,
+      "pairs": 30
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cx3cr1",
+      "target": "Banf1",
+      "positive": 1,
+      "reference": 219,
+      "pairs": 1
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cx3cr1",
+      "target": "Dpf2",
+      "positive": 3,
+      "reference": 182,
+      "pairs": 3
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cx3cr1",
+      "target": "Eif1ad",
+      "positive": 2,
+      "reference": 224,
+      "pairs": 2
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cx3cr1",
+      "target": "Fxr1",
+      "positive": 8,
+      "reference": 164,
+      "pairs": 7
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cx3cr1",
+      "target": "Matr3",
+      "positive": 3,
+      "reference": 179,
+      "pairs": 3
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cx3cr1",
+      "target": "Mef2c",
+      "positive": 7,
+      "reference": 165,
+      "pairs": 7
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cx3cr1",
+      "target": "Nsd3",
+      "positive": 19,
+      "reference": 132,
+      "pairs": 18
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cx3cr1",
+      "target": "Paip2",
+      "positive": 5,
+      "reference": 182,
+      "pairs": 5
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cx3cr1",
+      "target": "Rbm26",
+      "positive": 0,
+      "reference": 259,
+      "pairs": 0
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cx3cr1",
+      "target": "Rnaseh2c",
+      "positive": 2,
+      "reference": 210,
+      "pairs": 1
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cx3cr1",
+      "target": "Scyl1",
+      "positive": 7,
+      "reference": 162,
+      "pairs": 7
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cx3cr1",
+      "target": "Srebf1",
+      "positive": 11,
+      "reference": 159,
+      "pairs": 11
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cldn5",
+      "target": "Banf1",
+      "positive": 2,
+      "reference": 36,
+      "pairs": 2
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cldn5",
+      "target": "Dpf2",
+      "positive": 0,
+      "reference": 35,
+      "pairs": 0
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cldn5",
+      "target": "Eif1ad",
+      "positive": 0,
+      "reference": 33,
+      "pairs": 0
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cldn5",
+      "target": "Fxr1",
+      "positive": 0,
+      "reference": 29,
+      "pairs": 0
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cldn5",
+      "target": "Matr3",
+      "positive": 1,
+      "reference": 32,
+      "pairs": 1
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cldn5",
+      "target": "Mef2c",
+      "positive": 1,
+      "reference": 32,
+      "pairs": 1
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cldn5",
+      "target": "Nsd3",
+      "positive": 1,
+      "reference": 27,
+      "pairs": 1
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cldn5",
+      "target": "Paip2",
+      "positive": 1,
+      "reference": 29,
+      "pairs": 0
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cldn5",
+      "target": "Rbm26",
+      "positive": 0,
+      "reference": 40,
+      "pairs": 0
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cldn5",
+      "target": "Rnaseh2c",
+      "positive": 1,
+      "reference": 38,
+      "pairs": 1
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cldn5",
+      "target": "Scyl1",
+      "positive": 0,
+      "reference": 31,
+      "pairs": 0
+    },
+    {
+      "batch": "batch12",
+      "marker": "Cldn5",
+      "target": "Srebf1",
+      "positive": 1,
+      "reference": 29,
+      "pairs": 1
+    }
+  ],
+  "selection_checks": 2816,
+  "sha256": "37c47c753ef5f1ce37bb5e15139a39b36749af44c0da9cfce1ffe923d114d934"
+}

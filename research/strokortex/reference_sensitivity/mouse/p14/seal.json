@@ -1,0 +1,24 @@
+{
+  "time": "2026-12-30T12:41:33.609624+08:00",
+  "predictions": "488b60fbc7d226b05fa831d14633ffd9da37bf321ea15b54563a8f735a4773dd",
+  "membership": "45ec69052495bbe02701242f66faf66638ebcae98c3c44bed32921f7da352879",
+  "identity": "6ba7bfaeb197c9d243fbe31b25e5cf296569acc8426042e42d39a063e6a24879",
+  "protocol": "dfb47ff816fb35efff9f52abd232899f2f0c7c9f8f10940180355fbbd0e54b2b",
+  "code": "8ce3fc79019f2c339eba1a84f59ccb92ded3800c0d028629fbb92e52d5c5d870",
+  "genes": 32285,
+  "excluded": [
+    "Cul3",
+    "Trip12",
+    "Hnrnpu",
+    "Ash1l",
+    "Setd5",
+    "Bckdk",
+    "Kdm6b",
+    "Usp7",
+    "Wac",
+    "Kmt5b",
+    "Ptchd1"
+  ],
+  "remaining": 32274,
+  "rows": 585
+}

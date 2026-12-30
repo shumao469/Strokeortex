@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-30T12:29:06+08:00",
+  "inputs": {
+    "keys": "f8cca9e299c943beda5e8069dab61b90d40289381824ba6525c075420b1d7851",
+    "genes": "5e12e7d835bc8ddcfcf55fda049899df3bdf33be8a450cd8d51936f4432084d5",
+    "rna": "795ff8316977a26f4dcf9b04faa826ebfa02b94f38265411c2c4892729d41dde"
+  },
+  "sha256": {
+    "calibration.csv": "9caef773d9d1c6a3ff8b94bb8db3e7af4996cfca5a5df16470e7af6556d191f9",
+    "controls.csv": "43b0d72148bca3e2bb728ad0bb3e20b30a3cac98cd4c95ea46ee89400d62ea36",
+    "controls_mouse_macro.csv": "efad3866284108fbadfee789e5fb0a6118cf9f2bfc309be91d7d566fb32d8310",
+    "fold_seconds.csv": "a054f0d70a085d051c16a3acce025400c1b112f2e0cd0043df8127415ae4d382",
+    "mouse_macro.csv": "f9b4c6f8bc3671cc3e09dd0f84988f7d4aa680efcf4551b883cca932a4e79d19",
+    "observed.csv": "72c12ef723c6efaa135bf8d4bbebb32b004dedacafe9fb4d8b0ed978495f45b5",
+    "predictions.csv": "4fe0fb78c10ae1c91da257fdc857acbf9188bfd73b6bc1dfec1d0bf4e020aeb0",
+    "ranks.csv": "e5f75ccd9c945618297ba8514f694b329c2bae089d65b1e5878c9717d61a9e3f",
+    "registry.csv": "d797a555d53a046bf3ae1b60a433e85392de43400a9525a6d0ff35c2352809dc",
+    "shuffle_labels.csv": "96b8a3096b7293ad29ad864a6bfe7f322be7aea97176d8b639b1ecb34406d589",
+    "thresholds.csv": "a72d517d0db49d68b041e767e61eaeb5a5a069bdf5bbdcb3c9c1d58f135cfa40"
+  },
+  "freeze": "78842a49c8f642b594f0e70f1b36562807de5cf8eb957f0939bef9230a0ad756",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "elapsed_s": 30.116608600015752,
+  "input_audit": "dad18f1e961efb7d73fbc27a4dfc39f2287a8e2073bb843636eb36585ce538e6"
+}

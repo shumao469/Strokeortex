@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-30T12:45:15.240131+08:00",
+  "seconds": 8.578193499997724,
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "hash": "20f50abcd6b7b038915c4e57831a6011e146b75645257df08a2ce3afa8f76d09",
+  "panels": [
+    {
+      "panel": "mCherry",
+      "genes": 55416,
+      "downstream": 55412,
+      "axis_omissions": 4,
+      "unique_treated": 12,
+      "unique_scramble": 4,
+      "maximum_cosine_error": 3.964606420936434e-13,
+      "decisions": 98304
+    },
+    {
+      "panel": "GFP_P20",
+      "genes": 55416,
+      "downstream": 55412,
+      "axis_omissions": 4,
+      "unique_treated": 8,
+      "unique_scramble": 4,
+      "maximum_cosine_error": 2.257916076331412e-13,
+      "decisions": 13824
+    }
+  ],
+  "files": {
+    "by_arm.csv": "1bfdd3e5f78fffc6e3db9e0ed183e798ae4db28e72cbd6fe9ab785ae6559270f",
+    "by_library.csv": "f7828a523edf3964f7b3a7da516cb5d7774a179b3b80c1afab45565fcf18bcb4",
+    "decisions.csv.gz": "287c7c6f32308642897958c45c53d4847c53ec4418c15b511e94c468a33a401a",
+    "summary.csv": "61aa406a3c72223e9659314d3fab3d8e57f2efcd14f24cd5daeea44431af3c74"
+  },
+  "external_test_opened": false,
+  "gate_changed": false
+}

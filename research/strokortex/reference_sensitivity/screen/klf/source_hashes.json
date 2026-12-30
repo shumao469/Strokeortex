@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE343nnn/GSE343291/suppl/GSE343291_Klf9_13_913_counts.csv.gz",
+    "sha256": "6f220012a0435953f78956933af9a92b345227ff2906e7a0b2227409c01568ef",
+    "rows": 55416,
+    "distinct_ids": 55416,
+    "samples": 16
+  },
+  {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE343nnn/GSE343291/suppl/GSE343291_Klf_P10_P20_counts.csv.gz",
+    "sha256": "6b8e91b333a194e19b76746c4dd66a8341570c61fbde35fe26cd92e0f437ceaa",
+    "rows": 55416,
+    "distinct_ids": 55416,
+    "samples": 20
+  }
+]

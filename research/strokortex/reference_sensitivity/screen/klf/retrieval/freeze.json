@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-30T12:45:02.530720+08:00",
+  "pins": {
+    "run.py": "597ca2277a7fc1e3ec1dd420e43dda091471313dbcf5ecc2a78008a8cd7a9af8",
+    "protocol.md": "e003246be5d3346683a2fabb32aa15e42fecfc12e319ce79e336632fb17bb4a0",
+    "sample_map.csv": "e3142563b999538053b8447fbb3d08323f457f9c2ac5cf1393011fc739cb9acd",
+    "GSE343291_Klf9_13_913_counts.csv.gz": "6f220012a0435953f78956933af9a92b345227ff2906e7a0b2227409c01568ef",
+    "GSE343291_Klf_P10_P20_counts.csv.gz": "6b8e91b333a194e19b76746c4dd66a8341570c61fbde35fe26cd92e0f437ceaa"
+  },
+  "prior_result_known": true
+}
