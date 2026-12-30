@@ -9,6 +9,7 @@ This directory contains the analysis scripts and protocols used for shared-respo
 - `Stimulation/` contains donor-held stimulation analysis and replay scripts.
 - `reference_sensitivity/` contains mouse and cortical comparison, retrieval and scoring workflows.
 - `Historical/` and `KLF/` contain historical result verification scripts and protocols.
+- `figure_workflow/` records the earlier figure reconstruction scripts and plotted values, with the environment and later author edits described separately.
 
 ## Inputs and execution
 

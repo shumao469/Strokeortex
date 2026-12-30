@@ -1,0 +1,159 @@
+Panel,Measure,Category,Series,Value,Min across 16 paired draws,Max across 16 paired draws,Source
+3A,MSE reduction vs same target (%),Batch 1 to 2,All queries,7.239902516394469,,,Figures.pptx and matching source data
+3A,MSE reduction vs same target (%),Batch 2 to 1,All queries,2.9720967961457845,,,Figures.pptx and matching source data
+3A,MSE reduction vs same target (%),Batch 1 to 2,Supported queries,20.527543814409064,,,Figures.pptx and matching source data
+3A,MSE reduction vs same target (%),Batch 2 to 1,Supported queries,17.25862525513562,,,Figures.pptx and matching source data
+3B,MSE (× 10⁻³),Batch 1 to 2,Zero,10.201011523172,,,Figures.pptx and matching source data
+3B,MSE (× 10⁻³),Batch 2 to 1,Zero,11.1367649927139,,,Figures.pptx and matching source data
+3B,MSE (× 10⁻³),Batch 1 to 2,Shared,10.8570004661098,,,Figures.pptx and matching source data
+3B,MSE (× 10⁻³),Batch 2 to 1,Shared,11.5388206068451,,,Figures.pptx and matching source data
+3B,MSE (× 10⁻³),Batch 1 to 2,Same target,11.704386649689202,,,Figures.pptx and matching source data
+3B,MSE (× 10⁻³),Batch 2 to 1,Same target,11.892270394220699,,,Figures.pptx and matching source data
+3C,MSE reduction (%),213661,Gain,11.324705220625752,11.040984560259437,11.696758920642692,"CHOOSE, target_replay/target_draws.csv"
+3C,MSE reduction (%),213662,Gain,6.274806623136364,5.870631364944934,6.577892185086121,"CHOOSE, target_replay/target_draws.csv"
+3C,MSE reduction (%),213663,Gain,4.47406567325308,4.126601338911917,4.788719932850871,"CHOOSE, target_replay/target_draws.csv"
+3C,MSE reduction (%),137116,Gain,2.3664822676060737,1.9362635324694621,2.700723061208321,"CHOOSE, target_replay/target_draws.csv"
+3C,MSE reduction (%),137117,Gain,3.75086925624154,3.4633942043582944,3.9532110124830933,"CHOOSE, target_replay/target_draws.csv"
+3C,MSE reduction (%),137118,Gain,2.2472198638423424,1.9596514129489484,2.591358091078011,"CHOOSE, target_replay/target_draws.csv"
+3C,MSE reduction (%),137119,Gain,3.970547121429036,3.663669707396011,4.335354632785782,"CHOOSE, target_replay/target_draws.csv"
+3C,MSE reduction (%),137120,Gain,0,0.0,0.0,"CHOOSE, target_replay/target_draws.csv"
+3C,MSE reduction (%),137121,Gain,2.9545405531972717,2.4841911274364636,3.589759199992093,"CHOOSE, target_replay/target_draws.csv"
+3C,MSE reduction (%),137123,Gain,5.248333336446198,4.593439891599626,5.796136108834538,"CHOOSE, target_replay/target_draws.csv"
+3D,MSE reduction vs zero (%),Batch 1 to 2,Other targets,-17.94432179350156,,,Figures.pptx and matching source data
+3D,MSE reduction vs zero (%),Batch 2 to 1,Other targets,-9.410832562090787,,,Figures.pptx and matching source data
+3D,MSE reduction vs zero (%),Batch 1 to 2,Non-targeting,-15.672057872137902,,,Figures.pptx and matching source data
+3D,MSE reduction vs zero (%),Batch 2 to 1,Non-targeting,-7.966188021905474,,,Figures.pptx and matching source data
+3E,Mean response MSE reduction vs zero (%),Held batch 2,"Training Other, scoring Other",-17.94432179350245,,,"CHOOSE full archive, per_draw.csv, class, batch holdout"
+3E,Mean response MSE reduction vs zero (%),Held batch 2,"Training Other, scoring NTC",-4.761937692863238,,,"CHOOSE full archive, per_draw.csv, class, batch holdout"
+3E,Mean response MSE reduction vs zero (%),Held batch 2,"Training NTC, scoring Other",-66.06792220470979,,,"CHOOSE full archive, per_draw.csv, class, batch holdout"
+3E,Mean response MSE reduction vs zero (%),Held batch 2,"Training NTC, scoring NTC",-15.672057872138057,,,"CHOOSE full archive, per_draw.csv, class, batch holdout"
+3E,Mean response MSE reduction vs zero (%),Held batch 1,"Training Other, scoring Other",-9.410832562091365,,,"CHOOSE full archive, per_draw.csv, class, batch holdout"
+3E,Mean response MSE reduction vs zero (%),Held batch 1,"Training Other, scoring NTC",-2.154859642816187,,,"CHOOSE full archive, per_draw.csv, class, batch holdout"
+3E,Mean response MSE reduction vs zero (%),Held batch 1,"Training NTC, scoring Other",-37.72372274549518,,,"CHOOSE full archive, per_draw.csv, class, batch holdout"
+3E,Mean response MSE reduction vs zero (%),Held batch 1,"Training NTC, scoring NTC",-7.966188021905585,,,"CHOOSE full archive, per_draw.csv, class, batch holdout"
+4A,Top-1 accuracy (%),Batch 1 to 2,Shared template,10.64814814814814,,,Figures.pptx and matching source data
+4A,Top-1 accuracy (%),Batch 2 to 1,Shared template,11.86342592592592,,,Figures.pptx and matching source data
+4A,Top-1 accuracy (%),Batch 1 to 2,Permuted labels,13.4439813921913,,,Figures.pptx and matching source data
+4A,Top-1 accuracy (%),Batch 2 to 1,Permuted labels,14.1495480858699,,,Figures.pptx and matching source data
+4A,Top-1 accuracy (%),Batch 1 to 2,Zero RNA query,18.99470899470899,,,Figures.pptx and matching source data
+4A,Top-1 accuracy (%),Batch 2 to 1,Zero RNA query,9.85780423280423,,,Figures.pptx and matching source data
+4A,Top-1 accuracy (%),Batch 1 to 2,Same-target templates,31.9684193121693,,,Figures.pptx and matching source data
+4A,Top-1 accuracy (%),Batch 2 to 1,Same-target templates,17.20114087301587,,,Figures.pptx and matching source data
+4B,Pairwise accuracy (%),Batch 1 to 2,Tied,50,,,Figures.pptx and matching source data
+4B,Pairwise accuracy (%),Batch 2 to 1,Tied,50.000000000000014,,,Figures.pptx and matching source data
+4B,Pairwise accuracy (%),Batch 1 to 2,Zero query,62.33961640211639,,,Figures.pptx and matching source data
+4B,Pairwise accuracy (%),Batch 2 to 1,Zero query,59.55129204459561,,,Figures.pptx and matching source data
+4B,Pairwise accuracy (%),Batch 1 to 2,Observed,64.18549332611832,,,Figures.pptx and matching source data
+4B,Pairwise accuracy (%),Batch 2 to 1,Observed,63.19100765306121,,,Figures.pptx and matching source data
+4C,Top-1 accuracy (%),Batch 1 to 2,Shared,2.77777777777777,,,Figures.pptx and matching source data
+4C,Top-1 accuracy (%),Batch 2 to 1,Shared,2.77777777777777,,,Figures.pptx and matching source data
+4C,Top-1 accuracy (%),Batch 1 to 2,Same target,2.23345948461689,,,Figures.pptx and matching source data
+4C,Top-1 accuracy (%),Batch 2 to 1,Same target,2.33204139964343,,,Figures.pptx and matching source data
+4D,Eligible queries (%),Batch 1 to 2,Eligible,45.21739130434783,,,Figures.pptx and matching source data
+4D,Eligible queries (%),Batch 2 to 1,Eligible,17.38035264483627,,,Figures.pptx and matching source data
+4E,Top-1 accuracy (%),213661,Zero query,13.88888888888888,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),213662,Zero query,19.76190476190475,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),213663,Zero query,23.333333333333332,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),137116,Zero query,4.86111111111111,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),137117,Zero query,18.88888888888888,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),137118,Zero query,14.28571428571428,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),137119,Zero query,15.277777777777771,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),137121,Zero query,5.83333333333333,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),137123,Zero query,0.0,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),213661,Measured RNA,21.44097222222222,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),213662,Measured RNA,29.88095238095238,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),213663,Measured RNA,44.58333333333333,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),137116,Measured RNA,15.277777777777771,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),137117,Measured RNA,23.125,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),137118,Measured RNA,22.32142857142857,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),137119,Measured RNA,17.43055555555555,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),137121,Measured RNA,13.33333333333333,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+4E,Top-1 accuracy (%),137123,Measured RNA,11.71875,,,"CHOOSE, journal_identification/diagnostic/pools.csv"
+5A,MSE reduction (%),D1 (20),Shared vs same target,7.207464215952175,,,Figures.pptx and matching source data
+5A,MSE reduction (%),D2 (20),Shared vs same target,11.96892564457781,,,Figures.pptx and matching source data
+5A,MSE reduction (%),D3 (9),Shared vs same target,-0.6214442808479381,,,Figures.pptx and matching source data
+5A,MSE reduction (%),D4 (20),Shared vs same target,5.1022579863523205,,,Figures.pptx and matching source data
+5A,MSE reduction vs same target (%),D1 (GW19#199-M),Excitatory Neurons,-17.125633279060647,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D2 (GW19#240719-F),Excitatory Neurons,-10.32719651354883,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D3 (GW20#200-F),Excitatory Neurons,2.611830145353655,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D4 (GW22#201-F),Excitatory Neurons,-2.564699276557514,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D1 (GW19#199-M),Inhibitory Neurons,3.4990233512812163,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D2 (GW19#240719-F),Inhibitory Neurons,14.915030237124792,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D3 (GW20#200-F),Inhibitory Neurons,NA,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D4 (GW22#201-F),Inhibitory Neurons,3.7028849261251273,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D1 (GW19#199-M),Oligodendrocytes,12.683176911520011,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D2 (GW19#240719-F),Oligodendrocytes,16.323634844996537,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D3 (GW20#200-F),Oligodendrocytes,NA,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D4 (GW22#201-F),Oligodendrocytes,7.705496554036861,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D1 (GW19#199-M),Radial Glia,9.463147815520323,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D2 (GW19#240719-F),Radial Glia,10.175183883549476,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D3 (GW20#200-F),Radial Glia,-3.171948364925492,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5A,MSE reduction vs same target (%),D4 (GW22#201-F),Radial Glia,3.996406513380557,,,"GSE284197, journal_cortex/query.csv, primary, NT"
+5B,MSE (× 10⁻³),Non-targeting,Zero,5.0470607482081,,,Figures.pptx and matching source data
+5B,MSE (× 10⁻³),Other targets,Zero,3.3023614678868998,,,Figures.pptx and matching source data
+5B,MSE (× 10⁻³),Non-targeting,Shared,5.809009384356,,,Figures.pptx and matching source data
+5B,MSE (× 10⁻³),Other targets,Shared,3.3426171325149,,,Figures.pptx and matching source data
+5B,MSE (× 10⁻³),Non-targeting,Same target,6.104471420685201,,,Figures.pptx and matching source data
+5B,MSE (× 10⁻³),Other targets,Same target,3.6483314515402,,,Figures.pptx and matching source data
+5C,MSE reduction (%),Primary,Shared vs same,4.840092056586965,,,Figures.pptx and matching source data
+5C,MSE reduction (%),Depth,Shared vs same,6.222345247463268,,,Figures.pptx and matching source data
+5C,MSE reduction (%),All,Shared vs same,9.683062812653564,,,Figures.pptx and matching source data
+5C,MSE reduction (%),Day 14,Shared vs same,0.9717463906452672,,,Figures.pptx and matching source data
+5D,Accuracy (%),D1,First place,60,,,Figures.pptx and matching source data
+5D,Accuracy (%),D2,First place,45,,,Figures.pptx and matching source data
+5D,Accuracy (%),D3,First place,67.5,,,Figures.pptx and matching source data
+5D,Accuracy (%),D4,First place,65,,,Figures.pptx and matching source data
+5D,Accuracy (%),D1,Pairwise,77.5,,,Figures.pptx and matching source data
+5D,Accuracy (%),D2,Pairwise,71.25,,,Figures.pptx and matching source data
+5D,Accuracy (%),D3,Pairwise,86.875,,,Figures.pptx and matching source data
+5D,Accuracy (%),D4,Pairwise,82.5,,,Figures.pptx and matching source data
+5E,Correct first choices,ARX,Measured RNA,14,,,Figures.pptx and matching source data
+5E,Correct first choices,NEUROD2,Measured RNA,3,,,Figures.pptx and matching source data
+5E,Correct first choices,NR2E1,Measured RNA,2,,,Figures.pptx and matching source data
+5E,Correct first choices,SOX2,Measured RNA,11,,,Figures.pptx and matching source data
+5E,Correct first choices,ZNF219,Measured RNA,10,,,Figures.pptx and matching source data
+5E,Correct first choices,ARX,Zero query,11,,,Figures.pptx and matching source data
+5E,Correct first choices,NEUROD2,Zero query,1,,,Figures.pptx and matching source data
+5E,Correct first choices,NR2E1,Zero query,0,,,Figures.pptx and matching source data
+5E,Correct first choices,SOX2,Zero query,0,,,Figures.pptx and matching source data
+5E,Correct first choices,ZNF219,Zero query,2,,,Figures.pptx and matching source data
+6A,MSE reduction vs zero (%),Microglia,Shared,53.16689960230623,,,Figures.pptx and matching source data
+6A,MSE reduction vs zero (%),Monocytes,Shared,1.0252238077016362,,,Figures.pptx and matching source data
+6A,MSE reduction vs zero (%),Microglia,Same condition,72.89464607340152,,,Figures.pptx and matching source data
+6A,MSE reduction vs zero (%),Monocytes,Same condition,28.69009088783144,,,Figures.pptx and matching source data
+6B,Top-1 accuracy (%),Microglia,Tied,14.285714285714286,,,Figures.pptx and matching source data
+6B,Top-1 accuracy (%),Monocytes,Tied,1.1111111111111112,,,Figures.pptx and matching source data
+6B,Top-1 accuracy (%),Microglia,Same condition,71.42857142857143,,,Figures.pptx and matching source data
+6B,Top-1 accuracy (%),Monocytes,Same condition,54.16666666666666,,,Figures.pptx and matching source data
+6C,MSE reduction vs zero (%),SFC180-01-01,Shared,52.19361155865065,,,Figures.pptx and matching source data
+6C,MSE reduction vs zero (%),SFC841-03-01,Shared,45.89742012640588,,,Figures.pptx and matching source data
+6C,MSE reduction vs zero (%),SFC854-03-02,Shared,54.46039723694723,,,Figures.pptx and matching source data
+6C,MSE reduction vs zero (%),SFC856-03-04,Shared,58.33810802860204,,,Figures.pptx and matching source data
+6C,MSE reduction vs zero (%),SFC180-01-01,Same regimen,72.07548919616247,,,Figures.pptx and matching source data
+6C,MSE reduction vs zero (%),SFC841-03-01,Same regimen,58.65352690325343,,,Figures.pptx and matching source data
+6C,MSE reduction vs zero (%),SFC854-03-02,Same regimen,79.06743874943965,,,Figures.pptx and matching source data
+6C,MSE reduction vs zero (%),SFC856-03-04,Same regimen,78.35912036028847,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),1,Shared,-3.4782421840484634,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),2,Shared,-2.477282772070754,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),3,Shared,1.9587505843456252,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),4,Shared,0.9459552551550844,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),5,Shared,3.2138822856569,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),6,Shared,2.4820771603834224,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),7,Shared,3.985065345989536,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),8,Shared,3.1324430619207977,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),9,Shared,0.1322557097011345,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),10,Shared,-6.103421135897058,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),11,Shared,4.532168748718346,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),12,Shared,-0.0076884756841755,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),1,Same cytokine,24.119500814933847,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),2,Same cytokine,5.252924799052949,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),3,Same cytokine,3.936107124379496,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),4,Same cytokine,9.922417089456392,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),5,Same cytokine,38.08838753382019,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),6,Same cytokine,38.67880257239147,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),7,Same cytokine,34.09162534966671,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),8,Same cytokine,41.80001986070029,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),9,Same cytokine,34.46595957321449,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),10,Same cytokine,23.264280715517817,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),11,Same cytokine,36.494277050018354,,,Figures.pptx and matching source data
+6D,MSE reduction vs zero (%),12,Same cytokine,38.12537189188561,,,Figures.pptx and matching source data
