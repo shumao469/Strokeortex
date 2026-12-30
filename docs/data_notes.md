@@ -1,7 +1,7 @@
-# 数据说明
+# Data notes
 
-数据来自 GEO GSE337349 的 StrokeTime 元数据。字典中 `orig.ident` 是样本标签，`Repository.Study.ID` 和 `Repository.Sample.ID` 提供来源索引。`model` 包含卒中模型及部分对照类别，`time.point` 和 `time.group` 提供时间信息。
+The input is the StrokeTime metadata from GEO accession GSE337349. In the data dictionary, `orig.ident` is a sample label, and `Repository.Study.ID` together with `Repository.Sample.ID` identifies the source. The `model` field records stroke models and some control categories. `time.point` and `time.group` describe sampling time.
 
-图谱整合多个研究，细胞数受采样、组织处理和测序设计影响。动物层面的统计需要核对原始研究中样本与动物的对应关系。对跨研究评估，应先冻结研究划分、对照定义、时间口径与评价指标。完整表达矩阵及作者分析流程由原研究维护。
+The atlas integrates several studies. Cell counts reflect sampling, tissue processing and sequencing design. Animal-level analysis requires verification of the relationship between samples and animals in the original studies. For cross-study evaluation, define the study splits, control groups, time conventions and evaluation metrics before analysing outcomes. The original study maintains the full expression matrix and analysis workflow.
 
-实测示例基于 `GSE337349_StrokeTime_metadata.rds`，SHA-256 为 `9d0900a60e99b10315144414c8d69aee61c7a1a397551c1e0f5f3469979a4f36`。
+The example summaries use `GSE337349_StrokeTime_metadata.rds`, with SHA-256 `9d0900a60e99b10315144414c8d69aee61c7a1a397551c1e0f5f3469979a4f36`.
