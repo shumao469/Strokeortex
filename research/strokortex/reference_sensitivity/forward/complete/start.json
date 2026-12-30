@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-30T12:55:33.966427+08:00",
+  "files": {
+    "score.py": "8cb773a459ec1951f58221f759584564ee4d8e397b4d87738a9afbc2d13d8824",
+    "protocol.md": "a71feb18c6e9b4aeac643a4c8dd068a2b9d0f9970e034c3fc964e766addbbfaf",
+    "prepare.py": "52c9b0c8f3226c90c2a42d1f5e6c9b719b82e35c5fe32c185c61acca03ef9eb6",
+    "sources.json": "c4e98dad1b7e2bf148a0942485316c8e02bde609304ebe36b1769a2cf2c155be",
+    "guide_map.tsv": "ca872adf670a470b43dab29dd35c62b2fb0460967bcfa4377b701a2c0ef9dd78"
+  }
+}

@@ -24,6 +24,7 @@ The local lock files document analysis choices and input versions. They carry no
 | [GSE328363](mouse/README.md) | Mouse models with a held multiplex and genotype. Are the reference effects similar in a different experiment? | Public RNA objects, sample metadata, cell-to-mouse crosswalk, pseudobulk counts, sealed predictions, absolute losses and replay. R and Python. |
 | [GSE343291](screen/klf/README.md) | Mouse cortical neurons sorted for bulk RNA. Which changes transfer to other samples? | All sample assignments, batch sensitivities, two reporter panels and their original control arms. |
 | [KLF retrieval](screen/klf/retrieval/README.md) | Can a measured change recover one of two or three labels? How often are independent Scramble samples accepted? | Distinct training and evaluation negatives, held labels, full candidate lists and a post hoc batch-conditioned permutation check. |
+| [Forward discrimination](forward/README.md) | Can a prediction identify its measured target response in a held-out cortical batch? | Pairwise distance ranks, strict top-1, target-level support, and a Gram identity check. |
 | [Historical retrieval](recognition/README.md) | A larger dictionary with seven held mice in turn. | Pinned development pseudobulk inputs required. Summary tables and verification receipts included. Individual query records, rankings and expression arrays remain with the input holder. |
 
 ## Interpretation
