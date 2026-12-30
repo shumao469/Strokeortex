@@ -3,7 +3,7 @@ from pathlib import Path
 import numpy as np
 P=Path(__file__).resolve().parent
 start=time.perf_counter()
-f=(P/'frozen_protocol.json').read_bytes()
+f=(P/'frozen_protocol.json').read_bytes().replace(b'\r\n',b'\n')
 assert hashlib.sha256(f).hexdigest()==(P/'frozen_protocol.sha256').read_text('utf8').strip()
 plan=json.loads(f)
 targets=sorted(plan['paired_target_files'])
