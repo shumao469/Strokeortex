@@ -1,0 +1,16 @@
+1 batch pooled reduction 53.5736
+1 prefix pooled reduction 57.0212
+2 intersection batch broad, matched, changes in zero and shared MSE (%): 55.2544 -13.1948 82.1453 54.8321
+2 intersection prefix broad, matched, changes in zero and shared MSE (%): 62.0241 -10.5301 84.0177 53.483
+2 same_held_panel batch broad, matched, changes in zero and shared MSE (%): 75.5158 -8.9843 91.4495 61.9399
+2 same_held_panel prefix broad, matched, changes in zero and shared MSE (%): 74.4253 -7.6066 90.7341 61.0136
+3 historical comparisons meeting the 1% criterion 0 of 12
+4 downstream_MSE 462 [0.795852, 0.013482]
+4 target_specific_downstream_MSE 461 [0.682369, 0.014876]
+5 downstream_MSE 0.010062
+5 target_specific_downstream_MSE 0.007511
+S5 mse -1.7054
+S5 shared_mse -8.8762
+S5 centered_mse -0.8221
+CD8 broad MSE ratio 1.12699
+CD8 matched MSE ratio 1.1275

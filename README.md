@@ -11,6 +11,8 @@ Strokeortex provides a lightweight command-line workflow for downloading the pub
 
 ## Research module
 
+[Strokortex publication analyses](research/strokortex/publication/) provides the CHOOSE organoid, human cortical slice, stimulation and reference sensitivity scripts, with protocols and input guidance.
+
 [Strokortex perturbation analysis](research/strokortex/) presents a separate cross-condition exploration of published brain-implanted GL261 tumour-cell responses. Its aggregate tumour profiles and target-label comparisons have a distinct source from the stroke atlas. Neuronal, stroke and animal-level validation require additional datasets.
 
 ## Atlas overview
