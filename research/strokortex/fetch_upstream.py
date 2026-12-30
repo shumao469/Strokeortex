@@ -53,6 +53,14 @@ for target,pair in plan['paired_target_files'].items():
      if attempt==5: raise
      time.sleep(min(2**attempt,30))
   git_hash=hashlib.sha1(('blob '+str(len(raw))+'\0').encode('ascii')+raw).hexdigest()
+  if args.source_dir and git_hash!=lookup[target,cond]['sha']:
+   # A Windows checkout may convert a text blob's LF line endings to CRLF.
+   # Accept the canonical form only when it matches the pinned Git blob.
+   canonical=raw.replace(b'\r\n',b'\n')
+   candidate=hashlib.sha1(('blob '+str(len(canonical))+'\0').encode('ascii')+canonical).hexdigest()
+   if candidate==lookup[target,cond]['sha']:
+    raw=canonical
+    git_hash=candidate
   if git_hash!=lookup[target,cond]['sha']:
    raise RuntimeError('Upstream Git blob hash mismatch for '+rel)
   reader=csv.reader(io.StringIO(raw.decode('utf8')),delimiter=' ',quotechar='"',skipinitialspace=True)
@@ -73,3 +81,4 @@ for target,pair in plan['paired_target_files'].items():
   temp.replace(dst)
   print('downloaded and verified',name,len(records),'genes',flush=True)
 print('Input acquisition complete. Run python analyse.py, then python verify.py and python plot.py.')
+
