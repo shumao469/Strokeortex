@@ -11,7 +11,7 @@ Strokeortex provides a lightweight command-line workflow for downloading the pub
 
 ## Research module
 
-[Strokeortex perturbation analysis](research/strokortex/) presents a separate cross-condition exploration of published brain-implanted GL261 tumour-cell responses. Its aggregate tumour profiles and target-label comparisons have a distinct source from the stroke atlas. Neuronal, stroke and animal-level validation require additional datasets.
+[Strokortex perturbation analysis](research/strokortex/) presents a separate cross-condition exploration of published brain-implanted GL261 tumour-cell responses. Its aggregate tumour profiles and target-label comparisons have a distinct source from the stroke atlas. Neuronal, stroke and animal-level validation require additional datasets.
 
 ## Atlas overview
 
