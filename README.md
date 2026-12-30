@@ -1,48 +1,50 @@
-# strokeTime
+# Strokeortex
 
-**缺血性卒中小鼠脑单细胞时序图谱的可复算元数据工具**
+**Reproducible metadata tools for the StrokeTime mouse ischaemic brain atlas**
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Data](https://img.shields.io/badge/GEO-GSE337349-087E8B)
 
-strokeTime 提供轻量命令行工具，帮助研究者获取公开图谱元数据，汇总研究、样本、细胞类别与卒中后时间信息，并为后续时序建模准备可追溯的样本清单。本工具基于公开的 **StrokeTime** 图谱，独立维护。原研究的分析代码和完整表达矩阵见下方来源。
+Strokeortex provides a lightweight command-line workflow for downloading the public StrokeTime metadata, summarising study and sample labels, cell classes and post-stroke time points, and preparing a traceable sample inventory for subsequent analyses. This independently maintained repository uses the published **StrokeTime** atlas. The original study's analysis code and full expression matrix are linked below.
 
-## 图谱概览
+[中文说明](README.zh-CN.md) · [Data notes](docs/data_notes.md) · [Original atlas](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE337349)
 
-本次从 GEO 元数据实际读取并核对的结果如下。
+## Atlas overview
 
-| 项目 | 数量 |
+The following counts were computed from the public GEO metadata.
+
+| Measure | Count |
 | --- | ---: |
-| 细胞 | 414,359 |
-| 来源研究 | 21 |
-| 研究内样本标签 | 103 |
-| 主要细胞类别 | 17 |
+| Cells | 414,359 |
+| Source studies | 21 |
+| Study-specific sample labels | 103 |
+| Major cell classes | 17 |
 
-样本标签按研究编号与样本编号联合计数。开展动物层面推断时，应回溯原研究的动物身份、混池方式及对照设计。图谱适合探索细胞状态的时间分布；受控靶点干预的验证需要相应实验数据。
+Sample labels are counted jointly with study identifiers. Animal-level analyses require the original studies' animal identities, pooling records and control designs. The atlas supports exploration of cell-state distributions over time. Controlled target-intervention questions require suitable perturbation data.
 
-## 快速开始
+## Quick start
 
-准备 Python 3.10 或更高版本，随后在终端执行。
+Install Python 3.10 or later, then clone this repository and create an environment.
 
 ```bash
-git clone https://github.com/shumao469/strokeTime.git
-cd strokeTime
+git clone https://github.com/shumao469/Strokeortex.git
+cd Strokeortex
 python -m venv .venv
 ```
 
-激活环境。Windows PowerShell 使用以下命令。
+Activate the environment on Windows PowerShell.
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-macOS 或 Linux 使用以下命令。
+On macOS or Linux, use the following command.
 
 ```bash
 source .venv/bin/activate
 ```
 
-安装工具并下载公开元数据。
+Install the tool and retrieve the public metadata.
 
 ```bash
 python -m pip install --upgrade pip
@@ -51,49 +53,51 @@ stroketime download --directory data
 stroketime summarize --metadata data/GSE337349_StrokeTime_metadata.rds --out results
 ```
 
-下载步骤同时获取元数据字典。已有同名文件会被复用。汇总步骤打印统计摘要，并生成以下文件。
+The download also retrieves the metadata dictionary. Existing files are reused. The summarisation prints a summary and produces these files.
 
-| 文件 | 内容 |
+| File | Content |
 | --- | --- |
-| `results/summary.json` | 细胞、研究、样本标签、类别计数及输入文件 SHA-256 |
-| `results/sample_cell_counts.csv` | 按研究、样本、模型、时间和细胞类别汇总的细胞数 |
+| `results/summary.json` | Cell, study, sample-label and class counts with the input SHA-256 |
+| `results/sample_cell_counts.csv` | Cell counts by study, sample, model, time and cell class |
 
-也可使用包含相同必要列的 CSV 元数据执行 `stroketime summarize --metadata metadata.csv --out results`。必要列为 `Repository.Study.ID`、`Repository.Sample.ID`、`cellclass`、`model`、`time.point` 和 `time.group`。
+A CSV file containing the required columns can also be used with `stroketime summarize --metadata metadata.csv --out results`. The required columns are `Repository.Study.ID`, `Repository.Sample.ID`, `cellclass`, `model`, `time.point` and `time.group`.
 
-## 分析流程
+The installed command and Python module retain the name `stroketime` so existing scripts continue to run.
 
-1. 从 [GEO GSE337349](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE337349) 获取元数据及字典。
-2. 读取 RDS 数据框，检查关键字段并统计缺失值。
-3. 按研究和样本标签汇总细胞数，保留模型、时间与细胞类别。
-4. 记录输入文件的 SHA-256，便于复核运行来源。
-5. 根据原研究的生物重复和对照信息制定后续留出设计。
+## Workflow
 
-## 项目结构
+1. Obtain the metadata and dictionary from [GEO GSE337349](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE337349).
+2. Read the RDS data frame, check required fields and count missing values.
+3. Summarise cells by study and sample label, preserving model, time and cell-class fields.
+4. Record the input SHA-256 to support provenance checks.
+5. Use each original study's biological-replicate and control information to design subsequent holdouts.
+
+## Repository layout
 
 ```text
-strokeTime/
-├── src/stroketime/cli.py     # 下载、读取与汇总入口
-├── tests/test_cli.py         # 合成数据单元测试
-├── docs/                     # 数据来源与使用边界
-├── examples/                 # 实测汇总示例
-├── pyproject.toml            # 安装配置
+Strokeortex/
+├── src/stroketime/cli.py     # Download, read and summarise metadata
+├── tests/test_cli.py         # Unit tests with synthetic data
+├── docs/                     # Data provenance and interpretation
+├── examples/                 # Example summaries
+├── pyproject.toml            # Package configuration
 └── README.md
 ```
 
-运行测试。
+Run the tests from the repository root.
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-## 数据与引用
+## Data and citation
 
-- [StrokeTime 原论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13695117/)
-- [GEO 数据与补充文件](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE337349)
-- [原研究代码](https://github.com/jopeptid/StrokeTime-paper-code-repository)
+- [Original StrokeTime article](https://doi.org/10.1016/j.isci.2026.117938)
+- [GEO accession and supplementary files](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE337349)
+- [Original study's code](https://github.com/jopeptid/StrokeTime-paper-code-repository)
 
-使用图谱时请引用原研究及相关来源研究。完整原始计数矩阵由 GEO 提供，大小约 1.8 GB。本仓库的默认流程仅获取元数据，适合先完成样本设计核查。表达分析可在取得完整矩阵后使用相应的 R 或单细胞工具开展。
+Please cite the original atlas and its source studies when using the data. GEO provides the full count matrix, approximately 1.8 GB. The default workflow downloads metadata only, allowing sample design to be examined first. Expression analysis can use the complete matrix with suitable R or single-cell tools.
 
-## 后续应用
+## Further analyses
 
-可基于样本清单设计按研究留出、时间留出和细胞类别分层的评估。预测群体状态分布时，可比较上一时点延续、时间回归和最优传输，并结合原研究记录核实生物重复与数据来源。
+The sample inventory can support study-level holdouts, time-point holdouts and cell-class stratification. A population-state distribution study can compare persistence, time regression and optimal transport, with biological replication checked against each original study.
