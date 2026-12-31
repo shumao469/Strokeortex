@@ -13,12 +13,6 @@ The two comparison conditions are radiotherapy (RT) and no radiotherapy (noRT). 
 | Full | 0.31854 | 0.15028 | 7 of 33 | 0.996 of 33 |
 | Target-centred | 0.36309 | 0.01424 | 5 of 33 | 0.989 of 33 |
 
-![Exploratory full and target-centred alignment and retrieval](output/Figure_S7.svg)
-
-The grey ranges are the 2.5th–97.5th percentiles across 10,000 target-label permutations. They describe the permutation distribution, not confidence intervals for new animals or experiments. The centred mean cosine and top-1 count have unadjusted, one-sided, plus-one permutation probabilities of 0.00009999 and 0.00169983, respectively. Four related exploratory metrics were examined and these values are not adjusted for multiple comparisons. Their interpretation depends on exchangeability of target labels.
-
-For centring, each condition uses the mean of all 33 target profiles, including the query profiles. The 15,146-gene axis is the intersection of finite values across all 66 input tables, with all 42 target symbols in the source filename catalogue excluded. Both operations use information from the evaluation collection. This is a transductive descriptive comparison with known identities, rather than prospective prediction for an unseen target.
-
 ## Design and provenance
 
 The source is Liu SJ, Zou C, Pak J, et al. *In vivo perturb-seq of cancer and microenvironment cells dissects oncologic drivers and radiotherapy responses in glioblastoma*. Genome Biology 2024;25:256. [doi:10.1186/s13059-024-03404-6](https://doi.org/10.1186/s13059-024-03404-6).
@@ -35,7 +29,7 @@ The scripts use Python 3.13, NumPy, SciPy, Matplotlib and Requests. One tested e
 
 ```bash
 python -m pip install -r requirements.txt
-python fetch_upstream.py
+python fetch_upstream.py---------------------------------------
 python analyse.py
 python verify.py
 python plot.py
