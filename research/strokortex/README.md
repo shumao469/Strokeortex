@@ -1,4 +1,4 @@
-# Strokortex research: cross-condition target response profiles
+# Strokortex: cross-condition target response profiles
 
 This directory contains a self-contained, exploratory analysis of published glioblastoma perturbation data. The surrounding repository was originally created for reproducible metadata utilities for the StrokeTime mouse ischaemic brain atlas. This study is a separate research module.
 
