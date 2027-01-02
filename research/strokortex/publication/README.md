@@ -13,7 +13,7 @@ This directory contains the analysis scripts and protocols used for shared-respo
 
 ## Inputs and execution
 
-The code release contains scripts and protocols. The expression matrices, cached distances, expected score tables and source-data archive are not included here. Replay and verification commands in the component READMEs require those inputs in their recorded directory structure. Consult the data providers and the full analysis source-data package for the input files, checksums and dataset access terms before running these commands. The public processed human cortical slice data are GSE284197. Pass the input file explicitly to `Slices/cortex.py` and `Slices/verify.py`.
+The [reproducibility bundle](reproducibility/) contains scripts, compact cached distances, expected score tables and a one-command replay. Its README describes the tested stages, input checksums and source-specific data terms. Full expression matrices and reserved external outcomes are not included. Replay and verification commands in the component READMEs require the corresponding inputs in their recorded directory structure. Consult the data providers and the reproducibility bundle for access conditions. The public processed human cortical slice data are GSE284197. Pass the input file explicitly to `Slices/cortex.py` and `Slices/verify.py`.
 
 `CHOOSE/journal_identification/reproduce.py` provides the score-replay entry point when its recorded cached inputs are available. The historical `run.py` wrapper records a Windows and WSL environment and a machine-specific path. Adapt it to the execution environment. The protocol documents preserve the original analysis sequence and data definitions.
 
