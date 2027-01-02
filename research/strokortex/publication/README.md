@@ -19,6 +19,8 @@ The [reproducibility bundle](reproducibility/) contains scripts, compact cached 
 
 The paper uses supplementary figure numbers S1–S9. Historical source files may retain earlier S2–S10 labels, which map in order to the new S1–S9. The original 12 comparisons and 1% criterion refer to the historical atlas benchmark. The additional analyses address separately defined comparisons. Reserved external outcomes are outside this code release.
 
+The [figure verification report](FIGURE_VERIFICATION.md) records numerical checks and caption recommendations for the author-edited figures.
+
 ## Data and licences
 
 Source datasets have their own access and reuse terms. Parse Biosciences data and derived materials are subject to the provider's non-commercial attribution terms (CC BY-NC 4.0 where applicable). The repository's code licence does not replace dataset licences. Obtain source data directly from their providers and check the current terms.
